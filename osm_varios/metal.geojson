@@ -885,8 +885,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.6436801,
-          49.2203532
+          16.6436096,
+          49.2203674
         ]
       },
       "properties": {
@@ -22958,8 +22958,9 @@
         "@id": 3858444713,
         "@url": "https://www.openstreetmap.org/node/3858444713",
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
-        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
@@ -68768,6 +68769,7 @@
         "@id": 10304444148,
         "@url": "https://www.openstreetmap.org/node/10304444148",
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -123004,6 +123006,254 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.813532,
+          50.2166119
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14400033470,
+        "@url": "https://www.openstreetmap.org/node/14400033470",
+        "amenity": "recycling",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:metal": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8133537,
+          50.2165818
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14400033473,
+        "@url": "https://www.openstreetmap.org/node/14400033473",
+        "amenity": "recycling",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:metal": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8125391,
+          50.2166173
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14400033479,
+        "@url": "https://www.openstreetmap.org/node/14400033479",
+        "amenity": "recycling",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:metal": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8123508,
+          50.2166184
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14400033486,
+        "@url": "https://www.openstreetmap.org/node/14400033486",
+        "amenity": "recycling",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:metal": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8125018,
+          50.2165541
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14400033489,
+        "@url": "https://www.openstreetmap.org/node/14400033489",
+        "amenity": "recycling",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:metal": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.081408,
+          49.5983094
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14413574104,
+        "@url": "https://www.openstreetmap.org/node/14413574104",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0681111,
+          49.5987318
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14413574119,
+        "@url": "https://www.openstreetmap.org/node/14413574119",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0750941,
+          49.6001193
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14417744910,
+        "@url": "https://www.openstreetmap.org/node/14417744910",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0774164,
+          49.6011099
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14417744916,
+        "@url": "https://www.openstreetmap.org/node/14417744916",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6350947,
+          49.1052842
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14421174277,
+        "@url": "https://www.openstreetmap.org/node/14421174277",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "LineString",
         "coordinates": [
           [
@@ -124943,6 +125193,22 @@
           [
             16.6460104,
             49.2196491
+          ],
+          [
+            16.6460521,
+            49.2197634
+          ],
+          [
+            16.6460797,
+            49.2198391
+          ],
+          [
+            16.646096,
+            49.2198838
+          ],
+          [
+            16.6461292,
+            49.2199748
           ],
           [
             16.6461421,
@@ -130720,32 +130986,64 @@
         "type": "LineString",
         "coordinates": [
           [
-            13.342309,
-            49.744062
+            13.3423097,
+            49.7440596
           ],
           [
-            13.342239,
-            49.7441998
+            13.3422414,
+            49.7441932
           ],
           [
-            13.3425086,
-            49.744257
+            13.342344,
+            49.7442154
           ],
           [
-            13.3433094,
-            49.7444267
+            13.3424327,
+            49.7442355
+          ],
+          [
+            13.3425113,
+            49.7442524
+          ],
+          [
+            13.3427037,
+            49.7442968
+          ],
+          [
+            13.3427714,
+            49.7443124
+          ],
+          [
+            13.3433149,
+            49.7444379
           ],
           [
             13.3433801,
             49.7442875
           ],
           [
-            13.34284,
-            49.7441765
+            13.3431164,
+            49.7442281
           ],
           [
-            13.342309,
-            49.744062
+            13.3428407,
+            49.744173
+          ],
+          [
+            13.3428239,
+            49.7441694
+          ],
+          [
+            13.342505,
+            49.7441018
+          ],
+          [
+            13.3424162,
+            49.7440818
+          ],
+          [
+            13.3423097,
+            49.7440596
           ]
         ]
       },
@@ -153085,6 +153383,22 @@
                 49.2200102
               ],
               [
+                16.6461292,
+                49.2199748
+              ],
+              [
+                16.646096,
+                49.2198838
+              ],
+              [
+                16.6460797,
+                49.2198391
+              ],
+              [
+                16.6460521,
+                49.2197634
+              ],
+              [
                 16.6460104,
                 49.2196491
               ]
@@ -159176,32 +159490,64 @@
           [
             [
               [
-                13.342239,
-                49.7441998
+                13.3422414,
+                49.7441932
               ],
               [
-                13.342309,
-                49.744062
+                13.3423097,
+                49.7440596
               ],
               [
-                13.34284,
-                49.7441765
+                13.3424162,
+                49.7440818
+              ],
+              [
+                13.342505,
+                49.7441018
+              ],
+              [
+                13.3428239,
+                49.7441694
+              ],
+              [
+                13.3428407,
+                49.744173
+              ],
+              [
+                13.3431164,
+                49.7442281
               ],
               [
                 13.3433801,
                 49.7442875
               ],
               [
-                13.3433094,
-                49.7444267
+                13.3433149,
+                49.7444379
               ],
               [
-                13.3425086,
-                49.744257
+                13.3427714,
+                49.7443124
               ],
               [
-                13.342239,
-                49.7441998
+                13.3427037,
+                49.7442968
+              ],
+              [
+                13.3425113,
+                49.7442524
+              ],
+              [
+                13.3424327,
+                49.7442355
+              ],
+              [
+                13.342344,
+                49.7442154
+              ],
+              [
+                13.3422414,
+                49.7441932
               ]
             ]
           ]

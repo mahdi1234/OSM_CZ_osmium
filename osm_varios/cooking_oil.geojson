@@ -8153,6 +8153,7 @@
         "location": "overground",
         "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -18698,6 +18699,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.5769826,
+          50.0890427
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 6935990381,
+        "@url": "https://www.openstreetmap.org/node/6935990381",
+        "amenity": "recycling",
+        "opening_hours": "24/7",
+        "recycling:batteries": "yes",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:electrical_appliances": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling_type": "container",
+        "ref": "1014/003",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.4395221,
           49.2193872
         ]
@@ -21175,12 +21206,16 @@
         "@id": 7460682367,
         "@url": "https://www.openstreetmap.org/node/7460682367",
         "amenity": "recycling",
+        "opening_hours": "24/7",
+        "recycling:beverage_cartons": "yes",
         "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
-        "recycling_type": "container"
+        "recycling_type": "container",
+        "ref": "1014/013",
+        "wheelchair": "limited"
       }
     },
     {
@@ -43431,7 +43466,7 @@
         "type": "Point",
         "coordinates": [
           14.5802813,
-          50.0903658
+          50.090322
         ]
       },
       "properties": {
@@ -43439,9 +43474,24 @@
         "@id": 11133963964,
         "@url": "https://www.openstreetmap.org/node/11133963964",
         "amenity": "recycling",
+        "opening_hours": "24/7",
+        "recycling:aluminium": "yes",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:cardboard": "yes",
+        "recycling:cartons": "yes",
         "recycling:cooking_oil": "yes",
-        "recycling:oil": "yes",
-        "recycling_type": "container"
+        "recycling:glass_bottles": "yes",
+        "recycling:magazines": "yes",
+        "recycling:newspaper": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling_type": "container",
+        "ref": "1014/011",
+        "wheelchair": "limited"
       }
     },
     {
@@ -72153,6 +72203,34 @@
         "recycling:plastic_packaging": "yes",
         "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6387698,
+          49.1044239
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14424642464,
+        "@url": "https://www.openstreetmap.org/node/14424642464",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },

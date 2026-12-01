@@ -41844,10 +41844,12 @@
         "@id": 7661674755,
         "@url": "https://www.openstreetmap.org/node/7661674755",
         "amenity": "recycling",
-        "recycling:glass": "yes",
+        "recycling:clothes": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -112905,6 +112907,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.0845108,
+          49.1926348
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 12754530482,
+        "@url": "https://www.openstreetmap.org/node/12754530482",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.4230925,
           49.6908022
         ]
@@ -116014,6 +116043,7 @@
         "@id": 13261643830,
         "@url": "https://www.openstreetmap.org/node/13261643830",
         "amenity": "recycling",
+        "check_date:recycling": "2026-11-29",
         "recycling:batteries": "yes",
         "recycling:cans": "yes",
         "recycling:glass": "yes",
@@ -144740,12 +144770,16 @@
             49.7588871
           ],
           [
-            13.4036814,
-            49.758898
+            13.4037236,
+            49.7588906
           ],
           [
-            13.4036372,
-            49.7589022
+            13.4036811,
+            49.7588966
+          ],
+          [
+            13.4036363,
+            49.7589029
           ],
           [
             13.4034955,
@@ -146500,12 +146534,8 @@
             49.9518697
           ],
           [
-            15.6712618,
-            49.9517687
-          ],
-          [
-            15.6712632,
-            49.9517702
+            15.6712625,
+            49.9517695
           ],
           [
             15.6715722,
@@ -151356,6 +151386,52 @@
         "recycling:scrap_metal": "yes",
         "recycling_type": "centre",
         "wheelchair": "Tu, Th 14:00-18:00; Sa 08:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.1326469,
+            49.4686346
+          ],
+          [
+            13.1329736,
+            49.4684007
+          ],
+          [
+            13.1331945,
+            49.4685814
+          ],
+          [
+            13.1327676,
+            49.4688102
+          ],
+          [
+            13.1326137,
+            49.4686813
+          ],
+          [
+            13.1326469,
+            49.4686346
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1586241621,
+        "@url": "https://www.openstreetmap.org/way/1586241621",
+        "amenity": "recycling",
+        "name": "Sběrný dvůr Chocomyšl",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:hazardous_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "centre"
       }
     },
     {
@@ -174071,12 +174147,16 @@
                 49.7588871
               ],
               [
-                13.4036814,
-                49.758898
+                13.4037236,
+                49.7588906
               ],
               [
-                13.4036372,
-                49.7589022
+                13.4036811,
+                49.7588966
+              ],
+              [
+                13.4036363,
+                49.7589029
               ],
               [
                 13.4034955,
@@ -175835,12 +175915,8 @@
                 49.9518697
               ],
               [
-                15.6712618,
-                49.9517687
-              ],
-              [
-                15.6712632,
-                49.9517702
+                15.6712625,
+                49.9517695
               ],
               [
                 15.6715722,
@@ -181094,6 +181170,56 @@
         "recycling:scrap_metal": "yes",
         "recycling_type": "centre",
         "wheelchair": "Tu, Th 14:00-18:00; Sa 08:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                13.1326137,
+                49.4686813
+              ],
+              [
+                13.1326469,
+                49.4686346
+              ],
+              [
+                13.1329736,
+                49.4684007
+              ],
+              [
+                13.1331945,
+                49.4685814
+              ],
+              [
+                13.1327676,
+                49.4688102
+              ],
+              [
+                13.1326137,
+                49.4686813
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1586241621,
+        "@url": "https://www.openstreetmap.org/way/1586241621",
+        "amenity": "recycling",
+        "name": "Sběrný dvůr Chocomyšl",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:hazardous_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "centre"
       }
     }
   ]

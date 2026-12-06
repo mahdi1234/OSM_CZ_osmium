@@ -9340,45 +9340,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.3878545,
-          49.7472073
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 13970696790,
-        "@url": "https://www.openstreetmap.org/node/13970696790",
-        "air_conditioning": "yes",
-        "amenity": "restaurant",
-        "bar": "yes",
-        "brewery": "pilsner_urquell;gambrinus;kozel;elektrárna;birell",
-        "catering": "yes",
-        "cuisine": "regional;czech",
-        "delivery": "no",
-        "diet:gluten_free": "yes",
-        "diet:vegetarian": "yes",
-        "email": "info@naspilce.cz",
-        "internet_access": "yes",
-        "microbrewery": "yes",
-        "name": "Na Spilce",
-        "opening_hours": "Mo-Th 11:00-22:00, Fr,Sa 11:00-23:00, Su 11:00-22:00",
-        "outdoor_seating": "yes",
-        "payment:cash": "yes",
-        "payment:credit_cards": "yes",
-        "payment:debit_cards": "yes",
-        "phone": "+420 724 617 355",
-        "ref:vatin": "45357366",
-        "reservation": "recommended",
-        "smoking": "outside",
-        "website": "https://www.naspilce.cz/",
-        "wheelchair": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.1480494,
           49.6024435
         ]
@@ -10164,6 +10125,80 @@
         "wheelchair": "no",
         "wikidata": "Q101246551",
         "wikimedia_commons": "Category:Pivovar a penzion Beznoska"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.3878885,
+            49.7473922
+          ],
+          [
+            13.3880609,
+            49.7473373
+          ],
+          [
+            13.3880334,
+            49.7473012
+          ],
+          [
+            13.3878205,
+            49.7470224
+          ],
+          [
+            13.387648,
+            49.7470774
+          ],
+          [
+            13.3878885,
+            49.7473922
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 51166501,
+        "@url": "https://www.openstreetmap.org/way/51166501",
+        "addr:city": "Plzeň",
+        "addr:conscriptionnumber": "27",
+        "addr:housenumber": "27",
+        "addr:postcode": "30100",
+        "addr:street": "U Prazdroje",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "brewery": "pilsner_urquell;gambrinus;kozel;elektrárna;birell",
+        "building": "industrial",
+        "building:flats": "1",
+        "building:ruian:type": "1",
+        "catering": "yes",
+        "cuisine": "regional;czech",
+        "delivery": "no",
+        "diet:gluten_free": "yes",
+        "diet:vegetarian": "yes",
+        "email": "info@naspilce.cz",
+        "internet_access": "yes",
+        "microbrewery": "yes",
+        "name": "Na Spilce",
+        "opening_hours": "Mo-Th 11:00-22:00, Fr,Sa 11:00-23:00, Su 11:00-22:00",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+420 724 617 355",
+        "ref:ruian:addr": "24567809",
+        "ref:ruian:building": "24138975",
+        "ref:vatin": "45357366",
+        "reservation": "recommended",
+        "smoking": "outside",
+        "source": "cuzk:ruian",
+        "source:addr": "cuzk:ruian",
+        "start_date": "1992",
+        "website": "https://www.naspilce.cz/",
+        "wheelchair": "yes"
       }
     },
     {
@@ -16871,6 +16906,84 @@
         "wheelchair": "no",
         "wikidata": "Q101246551",
         "wikimedia_commons": "Category:Pivovar a penzion Beznoska"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                13.387648,
+                49.7470774
+              ],
+              [
+                13.3878205,
+                49.7470224
+              ],
+              [
+                13.3880334,
+                49.7473012
+              ],
+              [
+                13.3880609,
+                49.7473373
+              ],
+              [
+                13.3878885,
+                49.7473922
+              ],
+              [
+                13.387648,
+                49.7470774
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 51166501,
+        "@url": "https://www.openstreetmap.org/way/51166501",
+        "addr:city": "Plzeň",
+        "addr:conscriptionnumber": "27",
+        "addr:housenumber": "27",
+        "addr:postcode": "30100",
+        "addr:street": "U Prazdroje",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "brewery": "pilsner_urquell;gambrinus;kozel;elektrárna;birell",
+        "building": "industrial",
+        "building:flats": "1",
+        "building:ruian:type": "1",
+        "catering": "yes",
+        "cuisine": "regional;czech",
+        "delivery": "no",
+        "diet:gluten_free": "yes",
+        "diet:vegetarian": "yes",
+        "email": "info@naspilce.cz",
+        "internet_access": "yes",
+        "microbrewery": "yes",
+        "name": "Na Spilce",
+        "opening_hours": "Mo-Th 11:00-22:00, Fr,Sa 11:00-23:00, Su 11:00-22:00",
+        "outdoor_seating": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+420 724 617 355",
+        "ref:ruian:addr": "24567809",
+        "ref:ruian:building": "24138975",
+        "ref:vatin": "45357366",
+        "reservation": "recommended",
+        "smoking": "outside",
+        "source": "cuzk:ruian",
+        "source:addr": "cuzk:ruian",
+        "start_date": "1992",
+        "website": "https://www.naspilce.cz/",
+        "wheelchair": "yes"
       }
     },
     {

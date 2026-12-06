@@ -194278,8 +194278,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2655415,
-          50.6388982
+          15.2654672,
+          50.6389123
         ]
       },
       "properties": {
@@ -853997,9 +853997,9 @@
         "@type": "node",
         "@id": 14424748862,
         "amenity": "recycling",
-        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },
@@ -854016,9 +854016,9 @@
         "@type": "node",
         "@id": 14424748891,
         "amenity": "recycling",
-        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },
@@ -854377,6 +854377,27 @@
         "amenity": "recycling",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.34971,
+          50.0886884
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14455298601,
+        "amenity": "recycling",
+        "check_date": "2026-12-05",
+        "operator": "KLOKTEX",
+        "recycling:books": "yes",
+        "recycling:clothes": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -880606,8 +880627,8 @@
           [
             [
               [
-                18.2548001,
-                49.5910034
+                18.2548289,
+                49.5910038
               ],
               [
                 18.2548624,
@@ -880626,16 +880647,20 @@
                 49.5913681
               ],
               [
-                18.2549778,
-                49.591359
+                18.2549537,
+                49.5913568
               ],
               [
-                18.2549186,
-                49.5912406
+                18.254881,
+                49.5912089
               ],
               [
-                18.2548001,
-                49.5910034
+                18.254853,
+                49.5911486
+              ],
+              [
+                18.2548289,
+                49.5910038
               ]
             ]
           ]

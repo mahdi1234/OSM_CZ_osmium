@@ -6081,8 +6081,16 @@
         "addr:housenumber": "3033/28",
         "addr:postcode": "616 00",
         "addr:street": "Stránského",
+        "drink:beer": "yes",
         "name": "Svět piva",
-        "shop": "alcohol"
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "payment:visa_electron": "yes",
+        "shop": "alcohol",
+        "wheelchair": "yes"
       }
     },
     {
@@ -6739,6 +6747,41 @@
         "@url": "https://www.openstreetmap.org/node/9104120779",
         "name": "muJ Rum",
         "shop": "alcohol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2624138,
+          49.5966258
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9198271160,
+        "@url": "https://www.openstreetmap.org/node/9198271160",
+        "addr:city": "Olomouc",
+        "addr:housenumber": "2",
+        "addr:postcode": "77900",
+        "addr:street": "Kosinova",
+        "amenity": "pub",
+        "brewery": "bernard;clock;obora",
+        "check_date": "2026-04-01",
+        "check_date:opening_hours": "2026-04-01",
+        "contact:facebook": "https://www.facebook.com/vyhoukanasovaolomouc",
+        "description": "Pivnice, rumový bar, malá pivotéka a trochu vína.",
+        "drink:beer": "yes",
+        "email": "hu@vyhoukanasova.cz",
+        "image": "https://media-cdn.tripadvisor.com/media/photo-m/1280/1d/91/de/f0/interier.jpg",
+        "name": "Vyhoukaná sova",
+        "opening_hours": "Mo-Su,PH 15:00-24:00",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "phone": "+420 776 705 500",
+        "shop": "alcohol",
+        "wheelchair": "no"
       }
     },
     {

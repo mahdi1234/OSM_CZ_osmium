@@ -801,26 +801,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3515641,
-          50.0901112
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 2879538878,
-        "@url": "https://www.openstreetmap.org/node/2879538878",
-        "amenity": "recycling",
-        "operator": "Český červený kříž",
-        "recycling:clothes": "yes",
-        "recycling_type": "container",
-        "source": "CZ:IPRPraha:ortofoto;survey"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.4867318,
           50.0351123
         ]
@@ -29919,6 +29899,26 @@
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4531859,
+          50.054615
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458367626,
+        "@url": "https://www.openstreetmap.org/node/14458367626",
+        "amenity": "recycling",
+        "opening_hours": "24/7",
+        "operator": "Praha 4",
+        "recycling:clothes": "yes",
         "recycling_type": "container"
       }
     },

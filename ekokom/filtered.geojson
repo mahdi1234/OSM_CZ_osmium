@@ -54011,11 +54011,15 @@
         "charity": "yes",
         "check_date": "2025-03-27",
         "contact:phone": "+420 800839845",
-        "contact:website": "https://www.textileco.cz",
+        "contact:website": "https://www.textileco.eu",
         "operator": "Coretex CZ",
         "operator:wikidata": "Q137507932",
+        "recycling:bags": "yes",
+        "recycling:books": "yes",
         "recycling:clothes": "yes",
         "recycling:shoes": "yes",
+        "recycling:textiles": "yes",
+        "recycling:toys": "yes",
         "recycling_type": "container"
       }
     },
@@ -68914,10 +68918,21 @@
         "@type": "node",
         "@id": 2879538878,
         "amenity": "recycling",
-        "operator": "Český červený kříž",
+        "brand": "Textileco",
+        "brand:wikidata": "Q19602750",
+        "charity": "yes",
+        "check_date": "2025-03-27",
+        "contact:phone": "+420 800839845",
+        "contact:website": "https://www.textileco.eu",
+        "operator": "Coretex CZ",
+        "operator:wikidata": "Q137507932",
+        "recycling:bags": "yes",
+        "recycling:books": "yes",
         "recycling:clothes": "yes",
-        "recycling_type": "container",
-        "source": "CZ:IPRPraha:ortofoto;survey"
+        "recycling:shoes": "yes",
+        "recycling:textiles": "yes",
+        "recycling:toys": "yes",
+        "recycling_type": "container"
       }
     },
     {
@@ -101507,12 +101522,22 @@
         "@type": "node",
         "@id": 4193027481,
         "amenity": "recycling",
-        "operator": "KlokTex",
-        "operator:wikidata": "Q131441348",
+        "brand": "Textileco",
+        "brand:wikidata": "Q19602750",
+        "charity": "yes",
+        "check_date": "2025-03-27",
+        "contact:phone": "+420 800839845",
+        "contact:website": "https://www.textileco.eu",
+        "count": "2",
+        "operator": "Coretex CZ",
+        "operator:wikidata": "Q137507932",
+        "recycling:bags": "yes",
+        "recycling:books": "yes",
         "recycling:clothes": "yes",
         "recycling:shoes": "yes",
-        "recycling_type": "container",
-        "source": "CZ:IPRPraha:ortofoto"
+        "recycling:textiles": "yes",
+        "recycling:toys": "yes",
+        "recycling_type": "container"
       }
     },
     {
@@ -146961,8 +146986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9302013,
-          50.4396141
+          14.9302101,
+          50.4395759
         ]
       },
       "properties": {
@@ -365531,7 +365556,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.8603543,
+          13.8604391,
           49.1887755
         ]
       },
@@ -691054,8 +691079,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7229273,
-          50.5389239
+          14.7229277,
+          50.53895
         ]
       },
       "properties": {
@@ -750319,9 +750344,16 @@
         "@type": "node",
         "@id": 12883067902,
         "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -750386,9 +750418,11 @@
         "@type": "node",
         "@id": 12883076086,
         "amenity": "recycling",
-        "recycling:glass": "yes",
+        "recycling:beverage_cartons": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },
@@ -820930,6 +820964,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.4214318,
+          49.7466574
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 13902638488,
+        "amenity": "recycling",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.4910877,
           49.3810815
         ]
@@ -824168,6 +824219,44 @@
         "@id": 13970034723,
         "amenity": "recycling",
         "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4343253,
+          49.7456799
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 13970338604,
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.440724,
+          49.7448812
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 13970338890,
+        "amenity": "recycling",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling_type": "container"
@@ -844377,6 +844466,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.8278705,
+          49.6145518
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14248008181,
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.0639901,
           50.7870913
         ]
@@ -854398,6 +854505,154 @@
         "recycling:books": "yes",
         "recycling:clothes": "yes",
         "recycling:shoes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4199097,
+          49.7599245
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14456937170,
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8640349,
+          49.1887094
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14457220145,
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8160112,
+          50.6231785
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458298133,
+        "amenity": "recycling",
+        "operator": "Asekol",
+        "operator:wikidata": "Q36877392",
+        "recycling:batteries": "yes",
+        "recycling:light_bulbs": "no",
+        "recycling:small_electrical_appliances": "yes",
+        "recycling:tv_monitor": "no",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8160421,
+          50.6231523
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458298134,
+        "amenity": "recycling",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8131829,
+          50.6291702
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458298175,
+        "amenity": "recycling",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4531859,
+          50.054615
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458367626,
+        "amenity": "recycling",
+        "opening_hours": "24/7",
+        "operator": "Praha 4",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8146369,
+          50.6255936
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458373944,
+        "amenity": "recycling",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.262329,
+          49.3124901
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14458600200,
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling_type": "container"
       }
     },

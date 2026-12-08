@@ -12006,6 +12006,7 @@
         "@type": "way",
         "@id": 138037060,
         "@url": "https://www.openstreetmap.org/way/138037060",
+        "check_date:ramp": "2026-12-07",
         "handrail": "yes",
         "highway": "steps",
         "incline": "up",
@@ -12013,7 +12014,8 @@
         "ramp": "no",
         "source": "survey; cuzk:km",
         "step_count": "10",
-        "surface": "paving_stones"
+        "surface": "paving_stones",
+        "tactile_paving": "no"
       }
     },
     {
@@ -66440,6 +66442,30 @@
         "type": "LineString",
         "coordinates": [
           [
+            16.5560733,
+            49.1741924
+          ],
+          [
+            16.5561155,
+            49.1741927
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1382043169,
+        "@url": "https://www.openstreetmap.org/way/1382043169",
+        "highway": "steps",
+        "step_count": "9",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             16.5977776,
             49.2045538
           ],
@@ -66820,6 +66846,36 @@
         "step_count": "4",
         "surface": "paving_stones",
         "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.596352,
+            49.2308562
+          ],
+          [
+            16.5962647,
+            49.2309493
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1408888377,
+        "@url": "https://www.openstreetmap.org/way/1408888377",
+        "handrail:left": "yes",
+        "handrail:right": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "material": "metal",
+        "ramp": "no",
+        "step_count": "28",
+        "surface": "metal",
+        "tactile_paving": "yes"
       }
     },
     {
@@ -70271,6 +70327,30 @@
         "step_count": "43",
         "surface": "paved",
         "width": "1.5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.5566832,
+            49.1743595
+          ],
+          [
+            16.5566836,
+            49.1743244
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1590640646,
+        "@url": "https://www.openstreetmap.org/way/1590640646",
+        "highway": "steps",
+        "step_count": "14",
+        "surface": "paving_stones"
       }
     },
     {

@@ -49647,8 +49647,11 @@
         "amenity": "recycling",
         "opening_hours": "24/7",
         "operator": "KlokTex",
+        "operator:wikidata": "Q131441348",
         "recycling:clothes": "yes",
         "recycling:shoes": "yes",
+        "recycling:textiles": "yes",
+        "recycling:toys": "yes",
         "recycling_type": "container",
         "wheelchair": "limited"
       }
@@ -213861,38 +213864,6 @@
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling_type": "container"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.7311264,
-          50.6526203
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 7728745577,
-        "amenity": "recycling",
-        "name": "Sběrný dvůr",
-        "operator": "Zahradnictví Mimoň, p.o.",
-        "recycling:beverage_cartons": "yes",
-        "recycling:cans": "yes",
-        "recycling:cardboard": "yes",
-        "recycling:electrical_appliances": "yes",
-        "recycling:glass": "yes",
-        "recycling:glass_bottles": "yes",
-        "recycling:paper": "yes",
-        "recycling:paper_packaging": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
-        "recycling:plastic_packaging": "yes",
-        "recycling:scrap_metal": "yes",
-        "recycling:tyres": "yes",
-        "recycling_type": "centre",
-        "website": "https://www.mestomimon.cz/otevreny-urad/zivotni-prostredi/sberny-dvur/"
       }
     },
     {
@@ -535681,7 +535652,7 @@
         "@type": "node",
         "@id": 11103367982,
         "amenity": "recycling",
-        "check_date:recycling": "2025-08-31",
+        "check_date:recycling": "2026-12-10",
         "operator": "Diakonie Broumov",
         "operator:wikidata": "Q67814869",
         "recycling:clothes": "yes",
@@ -737268,6 +737239,8 @@
         "operator:wikidata": "Q131441348",
         "recycling:clothes": "yes",
         "recycling:shoes": "yes",
+        "recycling:textiles": "yes",
+        "recycling:toys": "yes",
         "recycling_type": "container",
         "wheelchair": "limited"
       }
@@ -856045,6 +856018,29 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.169718,
+          48.993365
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14481817217,
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:newspaper": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
           [
@@ -901559,6 +901555,83 @@
         "amenity": "recycling",
         "recycling:glass_bottles": "yes",
         "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                14.730432,
+                50.6525965
+              ],
+              [
+                14.7308275,
+                50.6522656
+              ],
+              [
+                14.7311573,
+                50.6525955
+              ],
+              [
+                14.7311797,
+                50.6526472
+              ],
+              [
+                14.7310407,
+                50.6527428
+              ],
+              [
+                14.7309031,
+                50.6528455
+              ],
+              [
+                14.7308261,
+                50.6528793
+              ],
+              [
+                14.7307767,
+                50.6528455
+              ],
+              [
+                14.7306544,
+                50.65276
+              ],
+              [
+                14.7305921,
+                50.6527437
+              ],
+              [
+                14.730432,
+                50.6525965
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1593248443,
+        "amenity": "recycling",
+        "operator": "Zahradnictví Mimoň, p.o.",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:cardboard": "yes",
+        "recycling:electrical_appliances": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling:tyres": "yes",
+        "recycling_type": "centre",
+        "website": "https://www.mestomimon.cz/otevreny-urad/zivotni-prostredi/sberny-dvur/"
       }
     }
   ]

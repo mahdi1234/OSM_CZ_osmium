@@ -7887,8 +7887,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.8796547,
-          50.2309646
+          12.8796448,
+          50.2309746
         ]
       },
       "properties": {
@@ -856028,13 +856028,68 @@
         "@type": "node",
         "@id": 14481817217,
         "amenity": "recycling",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2473439,
+          48.9726578
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14483686208,
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:newspaper": "yes",
-        "recycling:paper": "yes",
         "recycling:paper_packaging": "yes",
-        "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4279233,
+          49.541267
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14484713588,
+        "amenity": "recycling",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4236827,
+          49.5443604
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14484791341,
+        "amenity": "recycling",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
         "recycling_type": "container"
       }
     },

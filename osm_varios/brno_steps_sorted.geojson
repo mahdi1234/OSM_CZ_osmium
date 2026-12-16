@@ -26338,7 +26338,7 @@
         "handrail": "yes",
         "highway": "steps",
         "incline": "down",
-        "layer": "1",
+        "level": "1",
         "lit": "yes",
         "ramp": "no",
         "step_count": "7",
@@ -31968,6 +31968,35 @@
         "ramp": "no",
         "step_count": "8",
         "surface": "paving_stones",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.7185533,
+            49.2070411
+          ],
+          [
+            16.7185038,
+            49.207035
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1305397435,
+        "@url": "https://www.openstreetmap.org/way/1305397435",
+        "handrail:left": "no",
+        "handrail:right": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "no",
+        "step_count": "8",
+        "surface": "concrete",
         "tactile_paving": "no"
       }
     },
@@ -41718,7 +41747,8 @@
         "@type": "way",
         "@id": 103324851,
         "@url": "https://www.openstreetmap.org/way/103324851",
-        "handrail": "yes",
+        "handrail:left": "yes",
+        "handrail:right": "yes",
         "highway": "steps",
         "incline": "down",
         "lit": "yes",
@@ -47956,6 +47986,36 @@
         "highway": "steps",
         "step_count": "14",
         "surface": "paving_stones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.7181678,
+            49.2056692
+          ],
+          [
+            16.7182604,
+            49.2056526
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1594405967,
+        "@url": "https://www.openstreetmap.org/way/1594405967",
+        "handrail:left": "yes",
+        "handrail:right": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "14",
+        "surface": "concrete",
+        "tactile_paving": "no",
+        "width": "4"
       }
     },
     {
@@ -60517,6 +60577,7 @@
         "handrail": "yes",
         "highway": "steps",
         "incline": "up",
+        "level": "0;1",
         "lit": "yes",
         "ramp": "no",
         "source": "cuzk:km",

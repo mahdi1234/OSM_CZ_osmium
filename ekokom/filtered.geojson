@@ -3428,11 +3428,13 @@
         "@id": 377064826,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -3530,10 +3532,12 @@
         "@id": 390362931,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -3551,10 +3555,12 @@
         "@id": 390362932,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -4040,9 +4046,11 @@
         "@type": "node",
         "@id": 452326933,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -4894,6 +4902,7 @@
         "amenity": "recycling",
         "recycling:PET": "yes",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
@@ -4902,6 +4911,7 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -5068,10 +5078,12 @@
         "@id": 560865218,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34171"
       }
@@ -5800,9 +5812,11 @@
         "@id": 660804715,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "knowledge"
       }
@@ -6324,7 +6338,9 @@
         "@id": 677605067,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -12374,11 +12390,13 @@
         "@id": 1207597146,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "gps"
       }
@@ -12766,9 +12784,11 @@
         "@type": "node",
         "@id": 1239780803,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -18005,11 +18025,11 @@
         "@id": 1395393444,
         "amenity": "recycling",
         "recycling:batteries": "no",
-        "recycling:cans": "no",
+        "recycling:cans": "yes",
         "recycling:clothes": "no",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
-        "recycling:scrap_metal": "no",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -21882,10 +21902,12 @@
         "@type": "node",
         "@id": 1548638605,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -21980,11 +22002,13 @@
         "@type": "node",
         "@id": 1553124781,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34410"
       }
@@ -22612,8 +22636,10 @@
         "@type": "node",
         "@id": 1584190022,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -22936,8 +22962,10 @@
         "@id": 1596873026,
         "amenity": "recycling",
         "check_date:recycling": "2024-02-28",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -22955,11 +22983,13 @@
         "@type": "node",
         "@id": 1596873062,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -23276,9 +23306,11 @@
         "@type": "node",
         "@id": 1616712612,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -23528,9 +23560,11 @@
         "@id": 1634150942,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -25029,9 +25063,11 @@
         "@id": 1676384330,
         "amenity": "recycling",
         "check_date:recycling": "2025-10-21",
+        "recycling:cans": "yes",
         "recycling:clothes": "no",
         "recycling:glass": "no",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -25999,6 +26035,7 @@
         "@id": 1709849665,
         "amenity": "recycling",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
@@ -26006,6 +26043,7 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:small_electrical_appliances": "yes",
         "recycling_type": "container"
       }
@@ -26091,10 +26129,12 @@
         "@type": "node",
         "@id": 1712421855,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -26148,8 +26188,10 @@
         "@type": "node",
         "@id": 1712422454,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -26190,9 +26232,11 @@
         "@id": 1714700445,
         "amenity": "recycling",
         "check_date": "2021-08-20",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -26955,6 +26999,7 @@
         "@id": 1745831256,
         "amenity": "recycling",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
@@ -26962,6 +27007,7 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -27005,10 +27051,12 @@
         "@type": "node",
         "@id": 1745831271,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -30516,8 +30564,10 @@
         "@id": 1864596620,
         "amenity": "recycling",
         "check_date:recycling": "2025-07-01",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -31611,9 +31661,11 @@
         "@id": 1930456952,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -37575,9 +37627,11 @@
         "@id": 2196119385,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -41275,8 +41329,10 @@
         "@type": "node",
         "@id": 2300804241,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -45250,9 +45306,11 @@
         "@id": 2456728867,
         "amenity": "recycling",
         "check_date:recycling": "2025-04-03",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -53391,9 +53449,11 @@
         "@type": "node",
         "@id": 2688393541,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -54499,9 +54559,11 @@
         "@type": "node",
         "@id": 2742680684,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -61908,8 +61970,10 @@
         "@type": "node",
         "@id": 2816852131,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -62210,9 +62274,11 @@
         "@id": 2838672161,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -63268,11 +63334,13 @@
         "@id": 2846939730,
         "amenity": "recycling",
         "check_date": "2021-06-08",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34863",
@@ -72305,11 +72373,13 @@
         "@id": 3056595892,
         "amenity": "recycling",
         "check_date": "2021-06-05",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -75150,9 +75220,11 @@
         "amenity": "recycling",
         "check_date:recycling": "2025-10-09",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -90732,11 +90804,13 @@
         "@type": "node",
         "@id": 3824602524,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "no",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -90773,11 +90847,13 @@
         "@type": "node",
         "@id": 3824722172,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "no",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -91465,12 +91541,14 @@
         "@id": 3839808976,
         "amenity": "recycling",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "no",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "no",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -91536,9 +91614,11 @@
         "@type": "node",
         "@id": 3849318108,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -91555,11 +91635,13 @@
         "@type": "node",
         "@id": 3849399563,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -94255,9 +94337,11 @@
         "@id": 3939188922,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -95420,11 +95504,13 @@
         "@type": "node",
         "@id": 3978656849,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34074"
       }
@@ -95782,9 +95868,11 @@
         "@type": "node",
         "@id": 3981760706,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -95820,10 +95908,12 @@
         "@type": "node",
         "@id": 3981761272,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -97599,9 +97689,11 @@
         "amenity": "recycling",
         "check_date:recycling": "2024-05-06",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34205"
       }
@@ -102336,12 +102428,14 @@
         "@type": "node",
         "@id": 4230726040,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -102379,10 +102473,12 @@
         "@type": "node",
         "@id": 4230726042,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -102399,10 +102495,12 @@
         "@type": "node",
         "@id": 4230726043,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -102931,9 +103029,11 @@
         "@type": "node",
         "@id": 4239295687,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -103305,8 +103405,10 @@
         "@type": "node",
         "@id": 4252305336,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -106034,8 +106136,10 @@
         "@id": 4359156807,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -108271,9 +108375,11 @@
         "@type": "node",
         "@id": 4485946291,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -109179,8 +109285,10 @@
         "@id": 4576185087,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -109386,9 +109494,11 @@
         "@id": 4585809597,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -109799,8 +109909,10 @@
         "@type": "node",
         "@id": 4616593949,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -111345,8 +111457,10 @@
         "@id": 4692878957,
         "amenity": "recycling",
         "check_date:recycling": "2023-09-18",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -111395,10 +111509,12 @@
         "@type": "node",
         "@id": 4692878972,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -112171,11 +112287,13 @@
         "@type": "node",
         "@id": 4722136810,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -112588,9 +112706,11 @@
         "@id": 4742235391,
         "amenity": "recycling",
         "check_date:recycling": "2024-05-04",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -114263,8 +114383,10 @@
         "@type": "node",
         "@id": 4820839043,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -114281,8 +114403,10 @@
         "@type": "node",
         "@id": 4820839044,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -125054,10 +125178,12 @@
         "@type": "node",
         "@id": 5079823191,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -134322,9 +134448,11 @@
         "@type": "node",
         "@id": 5393806281,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -135444,9 +135572,11 @@
         "@type": "node",
         "@id": 5449242195,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -140823,7 +140953,9 @@
         "@id": 5773636911,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -141375,8 +141507,10 @@
         "@id": 5815619367,
         "amenity": "recycling",
         "check_date:recycling": "2023-11-04",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "35376"
       }
@@ -142118,9 +142252,11 @@
         "@type": "node",
         "@id": 5882867017,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -144609,9 +144745,11 @@
         "@type": "node",
         "@id": 6002565485,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container",
         "wheelchair": "yes"
@@ -145266,8 +145404,10 @@
         "@id": 6026593863,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34411"
       }
@@ -145356,8 +145496,10 @@
         "@id": 6032676702,
         "amenity": "recycling",
         "opening_hours": "24/7",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "wheelchair": "yes"
       }
@@ -145422,9 +145564,11 @@
         "@id": 6040167066,
         "amenity": "recycling",
         "opening_hours": "24/7",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -146477,10 +146621,12 @@
         "@type": "node",
         "@id": 6139377446,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -147047,9 +147193,11 @@
         "@type": "node",
         "@id": 6161876679,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -150337,8 +150485,10 @@
         "@type": "node",
         "@id": 6245524971,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "35285"
       }
@@ -151254,8 +151404,10 @@
         "@id": 6296680185,
         "amenity": "recycling",
         "opening_hours": "24/7",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "wheelchair": "yes"
       }
@@ -151523,9 +151675,11 @@
         "@type": "node",
         "@id": 6312775658,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -152124,6 +152278,7 @@
         "@id": 6343719019,
         "amenity": "recycling",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
@@ -152132,6 +152287,7 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -152911,10 +153067,12 @@
         "@type": "node",
         "@id": 6374342407,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -155380,9 +155538,11 @@
         "@type": "node",
         "@id": 6463661751,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34058"
       }
@@ -156021,10 +156181,12 @@
         "@type": "node",
         "@id": 6488979382,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -157396,10 +157558,12 @@
         "@id": 6512700139,
         "amenity": "recycling",
         "opening_hours": "24/7",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -157557,9 +157721,11 @@
         "@type": "node",
         "@id": 6512968552,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -157848,8 +158014,10 @@
         "@id": 6517560136,
         "amenity": "recycling",
         "opening_hours": "24/7",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -162275,14 +162443,10 @@
         "@type": "node",
         "@id": 6647906949,
         "amenity": "recycling",
-        "recycling:beverage_cartons": "yes",
         "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
-        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
         "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
@@ -165004,10 +165168,12 @@
         "@type": "node",
         "@id": 6735502129,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -165025,9 +165191,11 @@
         "@id": 6735509623,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -165044,9 +165212,11 @@
         "@type": "node",
         "@id": 6735519249,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -165064,10 +165234,12 @@
         "@id": 6735519408,
         "amenity": "recycling",
         "location": "overground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -167473,9 +167645,11 @@
         "@type": "node",
         "@id": 6769189392,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -167848,10 +168022,12 @@
         "@type": "node",
         "@id": 6776617178,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -168173,9 +168349,11 @@
         "@type": "node",
         "@id": 6785683332,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -169698,10 +169876,12 @@
         "@type": "node",
         "@id": 6823916907,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -171692,8 +171872,10 @@
         "@type": "node",
         "@id": 6876069441,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -172045,10 +172227,12 @@
         "@type": "node",
         "@id": 6887068908,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -172065,10 +172249,12 @@
         "@type": "node",
         "@id": 6887068909,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -172391,10 +172577,12 @@
         "@type": "node",
         "@id": 6900678756,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -180240,10 +180428,12 @@
         "@type": "node",
         "@id": 7041764492,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -180260,9 +180450,11 @@
         "@type": "node",
         "@id": 7041764556,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -189075,10 +189267,12 @@
         "@type": "node",
         "@id": 7245884980,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -191161,8 +191355,10 @@
         "@type": "node",
         "@id": 7280766891,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -191310,11 +191506,13 @@
         "@type": "node",
         "@id": 7283351811,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -196036,8 +196234,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.9459057,
-          49.7998501
+          13.9458882,
+          49.7997564
         ]
       },
       "properties": {
@@ -200517,10 +200715,12 @@
         "@type": "node",
         "@id": 7418779897,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -200537,9 +200737,11 @@
         "@type": "node",
         "@id": 7422176909,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -201362,9 +201564,11 @@
         "@type": "node",
         "@id": 7449353530,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -202014,8 +202218,10 @@
         "@type": "node",
         "@id": 7476465318,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -202054,10 +202260,12 @@
         "@id": 7476465338,
         "amenity": "recycling",
         "covered": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -203045,8 +203253,10 @@
         "@type": "node",
         "@id": 7497429566,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -203063,9 +203273,11 @@
         "@type": "node",
         "@id": 7497429568,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -203082,8 +203294,10 @@
         "@type": "node",
         "@id": 7497429569,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -210848,9 +211062,11 @@
         "@id": 7674663010,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -210867,8 +211083,10 @@
         "@type": "node",
         "@id": 7674663011,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -216568,11 +216786,13 @@
         "addr:street": "Kolaříkova",
         "amenity": "recycling",
         "opening_hours": "24/7",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:electrical_appliances": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container",
         "wheelchair": "yes"
@@ -216629,9 +216849,11 @@
         "@type": "node",
         "@id": 7773122115,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -217653,10 +217875,12 @@
         "@type": "node",
         "@id": 7798112148,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -220005,10 +220229,10 @@
         "@id": 7847668162,
         "amenity": "recycling",
         "recycling:beverage_cartons": "yes",
-        "recycling:cans": "no",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
-        "recycling:scrap_metal": "no",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -230910,10 +231134,12 @@
         "@type": "node",
         "@id": 8065674325,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -233153,6 +233379,7 @@
         "amenity": "recycling",
         "recycling:aluminium": "yes",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
@@ -233160,6 +233387,7 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -234475,11 +234703,13 @@
         "@type": "node",
         "@id": 8154874188,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -234690,8 +234920,10 @@
         "@type": "node",
         "@id": 8163562012,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -234985,9 +235217,11 @@
         "@type": "node",
         "@id": 8171527007,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "waste": "trash;recycling"
       }
@@ -242180,9 +242414,11 @@
         "@type": "node",
         "@id": 8306682832,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -261626,11 +261862,13 @@
         "amenity": "recycling",
         "operator": "Diecezni charita Brno",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "no",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "no",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -280070,8 +280308,10 @@
         "@type": "node",
         "@id": 8792715041,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -280211,10 +280451,12 @@
         "@type": "node",
         "@id": 8796004527,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -282036,8 +282278,10 @@
         "@type": "node",
         "@id": 8839137524,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -282249,9 +282493,11 @@
         "@type": "node",
         "@id": 8840244653,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -295617,8 +295863,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.0869107,
-          49.2059371
+          16.0868757,
+          49.2059265
         ]
       },
       "properties": {
@@ -301121,9 +301367,11 @@
         "@type": "node",
         "@id": 9122489544,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -302570,9 +302818,11 @@
         "@id": 9157376826,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34046"
       }
@@ -305839,9 +306089,11 @@
         "@type": "node",
         "@id": 9224975936,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34396"
       }
@@ -307032,10 +307284,12 @@
         "@type": "node",
         "@id": 9243669550,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -307667,10 +307921,12 @@
         "@type": "node",
         "@id": 9268034666,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34438"
       }
@@ -307688,9 +307944,11 @@
         "@type": "node",
         "@id": 9268034667,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "35254"
       }
@@ -307920,9 +308178,11 @@
         "@type": "node",
         "@id": 9269795517,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -310180,9 +310440,11 @@
         "@id": 9343460905,
         "amenity": "recycling",
         "check_date:recycling": "2026-02-28",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -310902,10 +311164,12 @@
         "@type": "node",
         "@id": 9356540076,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "ref:ekokom": "34226"
       }
@@ -310975,8 +311239,10 @@
         "@type": "node",
         "@id": 9356540079,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container"
       }
@@ -311218,11 +311484,13 @@
         "@type": "node",
         "@id": 9356657418,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -346185,8 +346453,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.4580828,
-          49.5237188
+          16.4580557,
+          49.5237197
         ]
       },
       "properties": {
@@ -363082,6 +363350,7 @@
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -536050,7 +536319,7 @@
         "@type": "node",
         "@id": 11110518937,
         "amenity": "recycling",
-        "check_date:recycling": "2025-09-01",
+        "check_date:recycling": "2026-12-13",
         "operator": "Helptex",
         "recycling:clothes": "yes",
         "recycling:shoes": "yes",
@@ -546285,31 +546554,6 @@
         "@id": 11264095028,
         "amenity": "recycling",
         "recycling:green_waste": "yes",
-        "recycling_type": "container"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.2936127,
-          49.6526244
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 11264467610,
-        "amenity": "recycling",
-        "recycling:cans": "yes",
-        "recycling:glass": "yes",
-        "recycling:glass_bottles": "yes",
-        "recycling:paper": "yes",
-        "recycling:paper_packaging": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
-        "recycling:plastic_packaging": "yes",
-        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -706746,8 +706990,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.5041958,
-          50.1200513
+          14.5043315,
+          50.1201007
         ]
       },
       "properties": {
@@ -716298,7 +716542,9 @@
         "@type": "node",
         "@id": 12543898897,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -718263,7 +718509,9 @@
         "@type": "node",
         "@id": 12558834782,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -721526,9 +721774,11 @@
         "@type": "node",
         "@id": 12598746314,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -721602,8 +721852,10 @@
         "@type": "node",
         "@id": 12600507012,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -721752,8 +722004,10 @@
         "@type": "node",
         "@id": 12600653556,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -722082,8 +722336,10 @@
         "@type": "node",
         "@id": 12601109781,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -722461,8 +722717,10 @@
         "@type": "node",
         "@id": 12603565542,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -722479,8 +722737,10 @@
         "@type": "node",
         "@id": 12603585698,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -726795,10 +727055,12 @@
         "@type": "node",
         "@id": 12631264429,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -726815,11 +727077,13 @@
         "@type": "node",
         "@id": 12631264430,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -727893,11 +728157,13 @@
         "@type": "node",
         "@id": 12642937815,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -727915,9 +728181,11 @@
         "@type": "node",
         "@id": 12642938873,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -728910,8 +729178,10 @@
         "@type": "node",
         "@id": 12650283141,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -729776,7 +730046,9 @@
         "@type": "node",
         "@id": 12663195533,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -729904,8 +730176,10 @@
         "@type": "node",
         "@id": 12666659632,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -730987,8 +731261,10 @@
         "@type": "node",
         "@id": 12681362176,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -731240,10 +731516,12 @@
         "@type": "node",
         "@id": 12688106594,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -731297,9 +731575,11 @@
         "@type": "node",
         "@id": 12688342188,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -733176,9 +733456,11 @@
         "@type": "node",
         "@id": 12715955114,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -733195,8 +733477,10 @@
         "@type": "node",
         "@id": 12715964170,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -733213,9 +733497,11 @@
         "@type": "node",
         "@id": 12715969714,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -735184,9 +735470,11 @@
         "@type": "node",
         "@id": 12741984796,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -735241,8 +735529,10 @@
         "@type": "node",
         "@id": 12742082374,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -737201,8 +737491,10 @@
         "@type": "node",
         "@id": 12754437332,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -737828,8 +738120,10 @@
         "@type": "node",
         "@id": 12762853224,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -738624,9 +738918,11 @@
         "@type": "node",
         "@id": 12775846831,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -738683,9 +738979,11 @@
         "@type": "node",
         "@id": 12775944496,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739058,9 +739356,11 @@
         "@type": "node",
         "@id": 12778559397,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739077,9 +739377,11 @@
         "@type": "node",
         "@id": 12778588692,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739096,9 +739398,11 @@
         "@type": "node",
         "@id": 12778593931,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739115,8 +739419,10 @@
         "@type": "node",
         "@id": 12778596786,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739150,10 +739456,12 @@
         "@type": "node",
         "@id": 12778624028,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739170,9 +739478,11 @@
         "@type": "node",
         "@id": 12778624146,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:food_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739586,8 +739896,10 @@
         "@type": "node",
         "@id": 12791851185,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739604,8 +739916,10 @@
         "@type": "node",
         "@id": 12791882572,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739622,8 +739936,10 @@
         "@type": "node",
         "@id": 12791887901,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -739640,11 +739956,13 @@
         "@type": "node",
         "@id": 12791888046,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:food_waste": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling_type": "container"
       }
@@ -739680,9 +739998,11 @@
         "@type": "node",
         "@id": 12794602478,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -742345,9 +742665,11 @@
         "@type": "node",
         "@id": 12814501038,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -742474,8 +742796,10 @@
         "@type": "node",
         "@id": 12814731644,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -742785,8 +743109,10 @@
         "@type": "node",
         "@id": 12817716548,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -742843,9 +743169,11 @@
         "@type": "node",
         "@id": 12817734835,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -744358,8 +744686,10 @@
         "@type": "node",
         "@id": 12831699590,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -744376,9 +744706,11 @@
         "@type": "node",
         "@id": 12831701623,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -745287,8 +745619,10 @@
         "@type": "node",
         "@id": 12842051252,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -746190,9 +746524,11 @@
         "@type": "node",
         "@id": 12850671876,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -748162,8 +748498,10 @@
         "@type": "node",
         "@id": 12870044370,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -749986,9 +750324,11 @@
         "@type": "node",
         "@id": 12882971331,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -750069,8 +750409,10 @@
         "@type": "node",
         "@id": 12882992632,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -750933,8 +751275,10 @@
         "@type": "node",
         "@id": 12890360981,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -750951,9 +751295,11 @@
         "@type": "node",
         "@id": 12890497356,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -750989,10 +751335,12 @@
         "@type": "node",
         "@id": 12890539870,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -751009,8 +751357,10 @@
         "@type": "node",
         "@id": 12890544770,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -751027,9 +751377,11 @@
         "@type": "node",
         "@id": 12890545818,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -751909,8 +752261,10 @@
         "@type": "node",
         "@id": 12898892930,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -752492,8 +752846,10 @@
         "@type": "node",
         "@id": 12906273345,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -752510,8 +752866,10 @@
         "@type": "node",
         "@id": 12906273358,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -752528,8 +752886,10 @@
         "@type": "node",
         "@id": 12906312294,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -752546,8 +752906,10 @@
         "@type": "node",
         "@id": 12906337993,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -752581,8 +752943,10 @@
         "@type": "node",
         "@id": 12906352028,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -752873,8 +753237,10 @@
         "@type": "node",
         "@id": 12918927281,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -753650,8 +754016,10 @@
         "@type": "node",
         "@id": 12949459379,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -753685,9 +754053,11 @@
         "@type": "node",
         "@id": 12949471358,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -753723,8 +754093,10 @@
         "@type": "node",
         "@id": 12949503218,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -754241,8 +754613,10 @@
         "@type": "node",
         "@id": 12953560293,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -759157,9 +759531,11 @@
         "@type": "node",
         "@id": 13018763001,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -759877,8 +760253,10 @@
         "@type": "node",
         "@id": 13022278477,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -761382,9 +761760,11 @@
         "@type": "node",
         "@id": 13039959122,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -761401,9 +761781,11 @@
         "@type": "node",
         "@id": 13039959573,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -761420,8 +761802,10 @@
         "@type": "node",
         "@id": 13039968995,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -761438,9 +761822,11 @@
         "@type": "node",
         "@id": 13039975606,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -761457,9 +761843,11 @@
         "@type": "node",
         "@id": 13039983121,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -763229,8 +763617,10 @@
         "@type": "node",
         "@id": 13047805260,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -763592,9 +763982,11 @@
         "@type": "node",
         "@id": 13055790291,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -764232,8 +764624,10 @@
         "@type": "node",
         "@id": 13063223216,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -764519,9 +764913,11 @@
         "@type": "node",
         "@id": 13068452576,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -765461,7 +765857,9 @@
         "@type": "node",
         "@id": 13074604473,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767057,9 +767455,11 @@
         "@type": "node",
         "@id": 13095980365,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767076,9 +767476,11 @@
         "@type": "node",
         "@id": 13095982989,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767095,8 +767497,10 @@
         "@type": "node",
         "@id": 13095982992,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767132,8 +767536,10 @@
         "@type": "node",
         "@id": 13095997280,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767150,9 +767556,11 @@
         "@type": "node",
         "@id": 13095997495,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767169,8 +767577,10 @@
         "@type": "node",
         "@id": 13095997527,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767187,8 +767597,10 @@
         "@type": "node",
         "@id": 13096000772,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767226,9 +767638,11 @@
         "@type": "node",
         "@id": 13096003949,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767245,8 +767659,10 @@
         "@type": "node",
         "@id": 13096008497,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767263,8 +767679,10 @@
         "@type": "node",
         "@id": 13096008823,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767281,8 +767699,10 @@
         "@type": "node",
         "@id": 13096009450,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767299,9 +767719,11 @@
         "@type": "node",
         "@id": 13096009451,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767680,8 +768102,10 @@
         "@type": "node",
         "@id": 13098208894,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767715,8 +768139,10 @@
         "@type": "node",
         "@id": 13098221670,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767752,8 +768178,10 @@
         "@type": "node",
         "@id": 13098246868,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767770,8 +768198,10 @@
         "@type": "node",
         "@id": 13098250944,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767788,8 +768218,10 @@
         "@type": "node",
         "@id": 13098251802,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767806,8 +768238,10 @@
         "@type": "node",
         "@id": 13098258237,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767824,8 +768258,10 @@
         "@type": "node",
         "@id": 13098260117,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767842,9 +768278,11 @@
         "@type": "node",
         "@id": 13098262685,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767861,8 +768299,10 @@
         "@type": "node",
         "@id": 13098271742,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767879,9 +768319,11 @@
         "@type": "node",
         "@id": 13098275823,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767898,8 +768340,10 @@
         "@type": "node",
         "@id": 13098277832,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767916,8 +768360,10 @@
         "@type": "node",
         "@id": 13098285468,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767934,8 +768380,10 @@
         "@type": "node",
         "@id": 13098288786,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -767952,9 +768400,11 @@
         "@type": "node",
         "@id": 13098294302,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -769938,7 +770388,9 @@
         "@type": "node",
         "@id": 13123556329,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -770090,10 +770542,12 @@
         "@type": "node",
         "@id": 13125414664,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -770110,10 +770564,12 @@
         "@type": "node",
         "@id": 13125414665,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -770798,8 +771254,10 @@
         "@type": "node",
         "@id": 13133124215,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -773207,8 +773665,10 @@
         "@type": "node",
         "@id": 13149495572,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -775330,8 +775790,10 @@
         "@type": "node",
         "@id": 13176987065,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -777479,8 +777941,10 @@
         "@type": "node",
         "@id": 13236313559,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -778866,8 +779330,10 @@
         "@type": "node",
         "@id": 13248339429,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -778884,9 +779350,11 @@
         "@type": "node",
         "@id": 13248350266,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -778903,8 +779371,10 @@
         "@type": "node",
         "@id": 13248366856,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -778940,8 +779410,10 @@
         "@type": "node",
         "@id": 13248379698,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -778958,9 +779430,11 @@
         "@type": "node",
         "@id": 13248502236,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -779077,9 +779551,11 @@
         "@type": "node",
         "@id": 13250000385,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:mixed": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -779395,7 +779871,9 @@
         "@type": "node",
         "@id": 13254025930,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -780569,8 +781047,10 @@
         "@type": "node",
         "@id": 13270525582,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -780589,11 +781069,13 @@
         "amenity": "recycling",
         "opening_hours": "24/7",
         "recycling:PET": "yes",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "wheelchair": "yes"
       }
@@ -782360,8 +782842,10 @@
         "@type": "node",
         "@id": 13287042538,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -783373,6 +783857,7 @@
         "amenity": "recycling",
         "opening_hours": "24/7",
         "recycling:PET": "yes",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
@@ -783380,6 +783865,7 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container",
         "wheelchair": "no"
@@ -783400,11 +783886,13 @@
         "amenity": "recycling",
         "opening_hours": "24/7",
         "recycling:PET": "yes",
+        "recycling:cans": "yes",
         "recycling:cardboard": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container",
         "wheelchair": "yes"
@@ -786047,8 +786535,10 @@
         "@type": "node",
         "@id": 13335660982,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -786795,9 +787285,11 @@
         "@type": "node",
         "@id": 13354257814,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -786966,8 +787458,10 @@
         "@type": "node",
         "@id": 13360085874,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -790929,8 +791423,10 @@
         "@type": "node",
         "@id": 13432593443,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -792336,9 +792832,11 @@
         "@type": "node",
         "@id": 13450626769,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -794795,8 +795293,10 @@
         "@type": "node",
         "@id": 13485117894,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -794813,9 +795313,11 @@
         "@type": "node",
         "@id": 13485145890,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -794851,8 +795353,10 @@
         "@type": "node",
         "@id": 13485181396,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -794888,10 +795392,12 @@
         "@type": "node",
         "@id": 13495307771,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -795041,8 +795547,10 @@
         "@type": "node",
         "@id": 13495404525,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -795172,8 +795680,10 @@
         "@type": "node",
         "@id": 13495432759,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -795785,9 +796295,11 @@
         "@type": "node",
         "@id": 13504289807,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -796770,8 +797282,10 @@
         "@type": "node",
         "@id": 13517080035,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -797470,8 +797984,10 @@
         "@type": "node",
         "@id": 13534107039,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -799036,8 +799552,10 @@
         "@type": "node",
         "@id": 13575835554,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -799224,9 +799742,11 @@
         "@type": "node",
         "@id": 13580350804,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -799281,9 +799801,11 @@
         "@type": "node",
         "@id": 13580357727,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -799810,9 +800332,11 @@
         "@type": "node",
         "@id": 13595825676,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -799907,9 +800431,11 @@
         "@type": "node",
         "@id": 13595832289,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -799965,7 +800491,9 @@
         "@type": "node",
         "@id": 13595841604,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -800018,8 +800546,10 @@
         "@type": "node",
         "@id": 13595844287,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -800036,9 +800566,11 @@
         "@type": "node",
         "@id": 13595846007,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -800720,8 +801252,10 @@
         "@type": "node",
         "@id": 13597561780,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -800738,8 +801272,10 @@
         "@type": "node",
         "@id": 13597562432,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -801671,9 +802207,11 @@
         "@type": "node",
         "@id": 13622464516,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -802299,9 +802837,11 @@
         "@type": "node",
         "@id": 13633557883,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -804881,9 +805421,11 @@
         "@type": "node",
         "@id": 13670931933,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -805569,8 +806111,10 @@
         "@type": "node",
         "@id": 13671582809,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -808633,8 +809177,10 @@
         "@type": "node",
         "@id": 13718978616,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -808668,8 +809214,10 @@
         "@type": "node",
         "@id": 13718996101,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -811743,8 +812291,10 @@
         "@type": "node",
         "@id": 13735188243,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container"
       }
@@ -811762,8 +812312,10 @@
         "@type": "node",
         "@id": 13735188247,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container"
       }
@@ -811781,8 +812333,10 @@
         "@type": "node",
         "@id": 13735188251,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container"
       }
@@ -811800,8 +812354,10 @@
         "@type": "node",
         "@id": 13735188256,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling:waste": "yes",
         "recycling_type": "container"
       }
@@ -813712,8 +814268,10 @@
         "@type": "node",
         "@id": 13765670794,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -814335,8 +814893,10 @@
         "@type": "node",
         "@id": 13774404649,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -814411,8 +814971,10 @@
         "@type": "node",
         "@id": 13774586381,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -821600,8 +822162,10 @@
         "@type": "node",
         "@id": 13915555108,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -822113,8 +822677,10 @@
         "@type": "node",
         "@id": 13924302589,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -823435,12 +824001,14 @@
         "@id": 13948507045,
         "amenity": "recycling",
         "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -824389,8 +824957,10 @@
         "@type": "node",
         "@id": 13970342636,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -828325,8 +828895,10 @@
         "@type": "node",
         "@id": 14019450638,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -828820,9 +829392,11 @@
         "@type": "node",
         "@id": 14020642583,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -830432,8 +831006,10 @@
         "@type": "node",
         "@id": 14054854616,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -830936,9 +831512,11 @@
         "@type": "node",
         "@id": 14060155055,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -831396,9 +831974,11 @@
         "@type": "node",
         "@id": 14068823180,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -831691,9 +832271,11 @@
         "@id": 14075343320,
         "amenity": "recycling",
         "location": "underground",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -835902,9 +836484,11 @@
         "@type": "node",
         "@id": 14122724541,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -840009,9 +840593,11 @@
         "@type": "node",
         "@id": 14181006142,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -840773,8 +841359,10 @@
         "@type": "node",
         "@id": 14181299896,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -840791,9 +841379,11 @@
         "@type": "node",
         "@id": 14181317658,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -841392,8 +841982,10 @@
         "@type": "node",
         "@id": 14186972903,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -843492,9 +844084,11 @@
         "@type": "node",
         "@id": 14226125578,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -843568,9 +844162,11 @@
         "@type": "node",
         "@id": 14226160562,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -843973,9 +844569,11 @@
         "@type": "node",
         "@id": 14240434949,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -843992,7 +844590,9 @@
         "@type": "node",
         "@id": 14240437042,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -844548,8 +845148,10 @@
         "@type": "node",
         "@id": 14246433003,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -845176,8 +845778,10 @@
         "@type": "node",
         "@id": 14254411272,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -845194,8 +845798,10 @@
         "@type": "node",
         "@id": 14254418319,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -852771,9 +853377,11 @@
         "@type": "node",
         "@id": 14386812762,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -852790,9 +853398,11 @@
         "@type": "node",
         "@id": 14386812766,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -853761,8 +854371,10 @@
         "@type": "node",
         "@id": 14420694730,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -853834,10 +854446,12 @@
         "@type": "node",
         "@id": 14420704450,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -853890,8 +854504,10 @@
         "@type": "node",
         "@id": 14420719140,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -853908,9 +854524,11 @@
         "@type": "node",
         "@id": 14420727054,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -853927,8 +854545,10 @@
         "@type": "node",
         "@id": 14420741208,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -855387,9 +856007,11 @@
         "@type": "node",
         "@id": 14465970706,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -855406,9 +856028,11 @@
         "@type": "node",
         "@id": 14466000413,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -855501,9 +856125,11 @@
         "@type": "node",
         "@id": 14466043210,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -855520,8 +856146,10 @@
         "@type": "node",
         "@id": 14466048805,
         "amenity": "recycling",
+        "recycling:cans": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -856051,11 +856679,9 @@
         "@id": 14483686208,
         "amenity": "recycling",
         "recycling:clothes": "yes",
-        "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
-        "recycling:newspaper": "yes",
-        "recycling:paper_packaging": "yes",
-        "recycling:plastic_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },

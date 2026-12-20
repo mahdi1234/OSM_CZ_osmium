@@ -6859,10 +6859,14 @@
         "@id": 2610956765,
         "@url": "https://www.openstreetmap.org/node/2610956765",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
+        "recycling:cans": "yes",
+        "recycling:clothes": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -16782,6 +16786,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.7485366,
+          50.1589513
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 6318342092,
+        "@url": "https://www.openstreetmap.org/node/6318342092",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.47445,
           50.0071136
         ]
@@ -23554,6 +23580,8 @@
         "@id": 8176231689,
         "@url": "https://www.openstreetmap.org/node/8176231689",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
+        "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
@@ -31815,6 +31843,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.1821031,
+          49.8270607
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9383388614,
+        "@url": "https://www.openstreetmap.org/node/9383388614",
+        "addr:conscriptionnumber": "876",
+        "addr:housenumber": "7",
+        "addr:street": "Liptaňské náměstí",
+        "amenity": "recycling",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container",
+        "source": "opendata.ostrava"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1693522,
+          49.8336568
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9383460228,
+        "@url": "https://www.openstreetmap.org/node/9383460228",
+        "addr:conscriptionnumber": "786",
+        "addr:housenumber": "1",
+        "addr:street": "Havanská",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
+        "recycling:cooking_oil": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container",
+        "source": "opendata.ostrava"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.5220975,
           50.198423
         ]
@@ -33048,6 +33126,7 @@
         "@id": 9622983268,
         "@url": "https://www.openstreetmap.org/node/9622983268",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
         "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
@@ -39616,8 +39695,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.231149,
-          49.5924358
+          17.2310999,
+          49.5924233
         ]
       },
       "properties": {

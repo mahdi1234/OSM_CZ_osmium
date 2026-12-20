@@ -2375,6 +2375,7 @@
         "@id": 956013257,
         "@url": "https://www.openstreetmap.org/node/956013257",
         "amenity": "recycling",
+        "check_date": "2026-12-19",
         "recycling:electronics": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
@@ -12883,10 +12884,14 @@
         "@id": 2610956765,
         "@url": "https://www.openstreetmap.org/node/2610956765",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
+        "recycling:cans": "yes",
+        "recycling:clothes": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -20495,29 +20500,6 @@
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
-        "recycling:plastic_packaging": "yes",
-        "recycling:scrap_metal": "yes",
-        "recycling_type": "container"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.2311266,
-          49.5951924
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 3095747430,
-        "@url": "https://www.openstreetmap.org/node/3095747430",
-        "amenity": "recycling",
-        "recycling:cans": "yes",
-        "recycling:metal_packaging": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
@@ -41214,12 +41196,14 @@
         "@id": 7122206496,
         "@url": "https://www.openstreetmap.org/node/7122206496",
         "amenity": "recycling",
-        "recycling:beverage_cartons": "yes",
+        "check_date:recycling": "2026-12-18",
         "recycling:cans": "yes",
+        "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -44080,6 +44064,34 @@
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9173166,
+          49.0405375
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 7567161612,
+        "@url": "https://www.openstreetmap.org/node/7567161612",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:clothes": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -47363,6 +47375,8 @@
         "@id": 8176231689,
         "@url": "https://www.openstreetmap.org/node/8176231689",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-19",
+        "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:green_waste": "yes",
@@ -59558,32 +59572,6 @@
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
         "recycling_type": "container"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.5863249,
-          49.2459565
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 9356657419,
-        "@url": "https://www.openstreetmap.org/node/9356657419",
-        "amenity": "recycling",
-        "recycling:beverage_cartons": "yes",
-        "recycling:cans": "yes",
-        "recycling:green_waste": "yes",
-        "recycling:paper": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
-        "recycling:plastic_packaging": "yes",
-        "recycling:scrap_metal": "yes",
-        "recycling_type": "container",
-        "ref:ekokom": "34503"
       }
     },
     {
@@ -76056,8 +76044,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.231149,
-          49.5924358
+          17.2310999,
+          49.5924233
         ]
       },
       "properties": {
@@ -134728,6 +134716,32 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9170409,
+          49.0490697
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14504462918,
+        "@url": "https://www.openstreetmap.org/node/14504462918",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "LineString",
         "coordinates": [
           [
@@ -158538,6 +158552,51 @@
         "type": "LineString",
         "coordinates": [
           [
+            16.5861859,
+            49.2209865
+          ],
+          [
+            16.5860664,
+            49.2209533
+          ],
+          [
+            16.5860814,
+            49.2209303
+          ],
+          [
+            16.5862009,
+            49.2209634
+          ],
+          [
+            16.5861859,
+            49.2209865
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1293846140,
+        "@url": "https://www.openstreetmap.org/way/1293846140",
+        "amenity": "recycling",
+        "building": "shed",
+        "covered": "yes",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             16.5929116,
             49.1430542
           ],
@@ -161435,6 +161494,51 @@
         "recycling:tyres": "yes",
         "recycling_type": "centre",
         "website": "https://www.cernahora.eu/sberne%2Dstredisko%2Dodpadu/ms-12331/p1=12331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.586418,
+            49.2210507
+          ],
+          [
+            16.58634,
+            49.2210289
+          ],
+          [
+            16.586355,
+            49.2210059
+          ],
+          [
+            16.586433,
+            49.2210277
+          ],
+          [
+            16.586418,
+            49.2210507
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1451587544,
+        "@url": "https://www.openstreetmap.org/way/1451587544",
+        "amenity": "recycling",
+        "building": "shed",
+        "covered": "yes",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
       }
     },
     {
@@ -188057,6 +188161,55 @@
           [
             [
               [
+                16.5860664,
+                49.2209533
+              ],
+              [
+                16.5860814,
+                49.2209303
+              ],
+              [
+                16.5862009,
+                49.2209634
+              ],
+              [
+                16.5861859,
+                49.2209865
+              ],
+              [
+                16.5860664,
+                49.2209533
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1293846140,
+        "@url": "https://www.openstreetmap.org/way/1293846140",
+        "amenity": "recycling",
+        "building": "shed",
+        "covered": "yes",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
                 16.5929116,
                 49.1430542
               ],
@@ -191128,6 +191281,55 @@
         "recycling:tyres": "yes",
         "recycling_type": "centre",
         "website": "https://www.cernahora.eu/sberne%2Dstredisko%2Dodpadu/ms-12331/p1=12331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                16.58634,
+                49.2210289
+              ],
+              [
+                16.586355,
+                49.2210059
+              ],
+              [
+                16.586433,
+                49.2210277
+              ],
+              [
+                16.586418,
+                49.2210507
+              ],
+              [
+                16.58634,
+                49.2210289
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1451587544,
+        "@url": "https://www.openstreetmap.org/way/1451587544",
+        "amenity": "recycling",
+        "building": "shed",
+        "covered": "yes",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
       }
     },
     {

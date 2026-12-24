@@ -20711,6 +20711,7 @@
         "@id": 7299903225,
         "@url": "https://www.openstreetmap.org/node/7299903225",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-20",
         "recycling:batteries": "yes",
         "recycling:small_electrical_appliances": "yes",
         "recycling_type": "container"
@@ -36145,6 +36146,31 @@
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:shoes": "yes",
+        "recycling:small_electrical_appliances": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4202982,
+          50.4808809
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9717815547,
+        "@url": "https://www.openstreetmap.org/node/9717815547",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-23",
+        "recycling:cooking_oil": "yes",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
         "recycling:small_electrical_appliances": "yes",
         "recycling_type": "container"
       }
@@ -54496,6 +54522,7 @@
         "@id": 12972892879,
         "@url": "https://www.openstreetmap.org/node/12972892879",
         "amenity": "recycling",
+        "recycling:batteries": "yes",
         "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass_bottles": "yes",
@@ -81110,6 +81137,71 @@
         "type": "LineString",
         "coordinates": [
           [
+            17.307989,
+            49.6655906
+          ],
+          [
+            17.308083,
+            49.6656795
+          ],
+          [
+            17.3082888,
+            49.6658743
+          ],
+          [
+            17.3083467,
+            49.6659291
+          ],
+          [
+            17.3087074,
+            49.6656901
+          ],
+          [
+            17.3083083,
+            49.6654467
+          ],
+          [
+            17.3081993,
+            49.6654918
+          ],
+          [
+            17.307989,
+            49.6655906
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1442295215,
+        "@url": "https://www.openstreetmap.org/way/1442295215",
+        "access": "customers",
+        "amenity": "recycling",
+        "email": "obec@belkovice-lastany.cz",
+        "name": "Sběrný dvůr Bělkovice-Lašťany",
+        "opening_hours": "Dec-Feb Sa 08:00-12:00; Mar-Nov Tu 14:00-18:00, Th 08:00-12:00,14:00-18:00, Sa 08:00-12:00; PH off",
+        "operator": "Obec Bělkovice-Lašťany",
+        "phone": "+420 585 396 661",
+        "recycling:bulky_waste": "yes",
+        "recycling:electrical_appliances": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:hazardous_waste": "yes",
+        "recycling:oil": "yes",
+        "recycling:paint": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:rubble": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling:tyres": "no",
+        "recycling_type": "centre",
+        "website": "https://www.belkovice-lastany.cz/odpadove-hospodarstvi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             16.0801205,
             50.1473262
           ],
@@ -107045,6 +107137,75 @@
         "recycling:small_appliances": "yes",
         "recycling:waste": "yes",
         "recycling_type": "centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                17.307989,
+                49.6655906
+              ],
+              [
+                17.3081993,
+                49.6654918
+              ],
+              [
+                17.3083083,
+                49.6654467
+              ],
+              [
+                17.3087074,
+                49.6656901
+              ],
+              [
+                17.3083467,
+                49.6659291
+              ],
+              [
+                17.3082888,
+                49.6658743
+              ],
+              [
+                17.308083,
+                49.6656795
+              ],
+              [
+                17.307989,
+                49.6655906
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1442295215,
+        "@url": "https://www.openstreetmap.org/way/1442295215",
+        "access": "customers",
+        "amenity": "recycling",
+        "email": "obec@belkovice-lastany.cz",
+        "name": "Sběrný dvůr Bělkovice-Lašťany",
+        "opening_hours": "Dec-Feb Sa 08:00-12:00; Mar-Nov Tu 14:00-18:00, Th 08:00-12:00,14:00-18:00, Sa 08:00-12:00; PH off",
+        "operator": "Obec Bělkovice-Lašťany",
+        "phone": "+420 585 396 661",
+        "recycling:bulky_waste": "yes",
+        "recycling:electrical_appliances": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:hazardous_waste": "yes",
+        "recycling:oil": "yes",
+        "recycling:paint": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:rubble": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling:tyres": "no",
+        "recycling_type": "centre",
+        "website": "https://www.belkovice-lastany.cz/odpadove-hospodarstvi/"
       }
     },
     {

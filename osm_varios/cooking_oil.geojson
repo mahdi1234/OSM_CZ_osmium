@@ -15195,6 +15195,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.322312,
+          50.039016
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 5299392383,
+        "@url": "https://www.openstreetmap.org/node/5299392383",
+        "amenity": "recycling",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.4967403,
           50.0687116
         ]
@@ -15258,6 +15279,30 @@
         "recycling:cooking_oil": "yes",
         "recycling:garden_waste": "yes",
         "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4515833,
+          50.1042156
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 5316323887,
+        "@url": "https://www.openstreetmap.org/node/5316323887",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-22",
+        "location": "overground",
+        "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling_type": "container"
@@ -24251,12 +24296,12 @@
         "@url": "https://www.openstreetmap.org/node/8269623126",
         "amenity": "recycling",
         "operator": "EKOR",
+        "operator:wikidata": "Q138356457",
         "recycling:batteries": "yes",
         "recycling:cooking_oil": "yes",
-        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
-        "recycling:waste": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container",
         "source": "https://www.mestovracov.cz/156-sberny-dvur-odpadu-a-stanoviste-kontejneru"
       }
@@ -31893,6 +31938,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.165445,
+          49.8300582
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9383460235,
+        "@url": "https://www.openstreetmap.org/node/9383460235",
+        "addr:conscriptionnumber": "590",
+        "addr:housenumber": "111",
+        "addr:street": "Hlavní třída",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-23",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container",
+        "source": "opendata.ostrava"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.5220975,
           50.198423
         ]
@@ -33945,6 +34016,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.4202982,
+          50.4808809
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9717815547,
+        "@url": "https://www.openstreetmap.org/node/9717815547",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-23",
+        "recycling:cooking_oil": "yes",
+        "recycling:food_waste": "yes",
+        "recycling:glass": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:small_electrical_appliances": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.4111994,
           50.4705784
         ]
@@ -34797,13 +34893,11 @@
         "@url": "https://www.openstreetmap.org/node/9824207617",
         "amenity": "recycling",
         "operator": "EKOR",
+        "operator:wikidata": "Q138356457",
         "recycling:cooking_oil": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:paper_packaging": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bags": "yes",
-        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container",
         "source": "https://www.mestovracov.cz/156-sberny-dvur-odpadu-a-stanoviste-kontejneru"
       }
@@ -35029,6 +35123,31 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0934504,
+          49.7359689
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 9902599701,
+        "@url": "https://www.openstreetmap.org/node/9902599701",
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-20",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_bottles": "yes",
         "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
@@ -63777,9 +63896,10 @@
         "@url": "https://www.openstreetmap.org/node/12470849476",
         "amenity": "recycling",
         "operator": "EKOR",
+        "operator:wikidata": "Q138356457",
         "recycling:cooking_oil": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container",
         "source": "https://www.mestovracov.cz/156-sberny-dvur-odpadu-a-stanoviste-kontejneru"
       }
@@ -66714,6 +66834,7 @@
         "@id": 12972892879,
         "@url": "https://www.openstreetmap.org/node/12972892879",
         "amenity": "recycling",
+        "recycling:batteries": "yes",
         "recycling:cans": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass_bottles": "yes",
@@ -72378,6 +72499,29 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0104674,
+          48.8047702
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14507191775,
+        "@url": "https://www.openstreetmap.org/node/14507191775",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:small_metal": "yes",
         "recycling_type": "container"
       }
     },
@@ -83370,6 +83514,46 @@
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
         "recycling_type": "centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            17.3372346,
+            49.0903879
+          ],
+          [
+            17.3371689,
+            49.0903651
+          ],
+          [
+            17.33724,
+            49.0902763
+          ],
+          [
+            17.337307,
+            49.0902992
+          ],
+          [
+            17.3372346,
+            49.0903879
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1596220858,
+        "@url": "https://www.openstreetmap.org/way/1596220858",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
       }
     },
     {
@@ -94957,6 +95141,50 @@
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
         "recycling_type": "centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                17.3371689,
+                49.0903651
+              ],
+              [
+                17.33724,
+                49.0902763
+              ],
+              [
+                17.337307,
+                49.0902992
+              ],
+              [
+                17.3372346,
+                49.0903879
+              ],
+              [
+                17.3371689,
+                49.0903651
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1596220858,
+        "@url": "https://www.openstreetmap.org/way/1596220858",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
       }
     }
   ]

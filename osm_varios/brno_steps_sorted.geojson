@@ -268,11 +268,13 @@
         "@type": "way",
         "@id": 1270738856,
         "@url": "https://www.openstreetmap.org/way/1270738856",
+        "check_date:surface": "2026-12-19",
         "handrail": "no",
         "highway": "steps",
         "incline": "up",
         "ramp": "no",
-        "step_count": "1"
+        "step_count": "1",
+        "surface": "paving_stones"
       }
     },
     {
@@ -613,11 +615,18 @@
         "@type": "way",
         "@id": 320559018,
         "@url": "https://www.openstreetmap.org/way/320559018",
+        "check_date:handrail": "2026-12-20",
+        "check_date:ramp": "2026-12-20",
+        "check_date:tactile_paving": "2026-12-20",
+        "handrail": "yes",
         "highway": "steps",
         "incline": "up",
         "lit": "yes",
+        "ramp": "separate",
+        "ramp:wheelchair": "separate",
         "step_count": "2",
-        "surface": "concrete"
+        "surface": "concrete",
+        "tactile_paving": "yes"
       }
     },
     {
@@ -11327,6 +11336,7 @@
         "@type": "way",
         "@id": 1495887695,
         "@url": "https://www.openstreetmap.org/way/1495887695",
+        "check_date:tactile_paving": "2026-12-20",
         "handrail:left": "no",
         "handrail:right": "yes",
         "highway": "steps",
@@ -11334,6 +11344,7 @@
         "ramp": "no",
         "step_count": "4",
         "surface": "concrete",
+        "tactile_paving": "yes",
         "width": "1"
       }
     },
@@ -15943,11 +15954,17 @@
         "@type": "way",
         "@id": 1195188103,
         "@url": "https://www.openstreetmap.org/way/1195188103",
+        "check_date:handrail": "2026-12-20",
+        "check_date:ramp": "2026-12-20",
+        "check_date:tactile_paving": "2026-12-20",
+        "handrail": "yes",
         "highway": "steps",
         "incline": "up",
         "lit": "yes",
+        "ramp": "no",
         "step_count": "5",
-        "surface": "concrete"
+        "surface": "concrete",
+        "tactile_paving": "no"
       }
     },
     {
@@ -17296,6 +17313,62 @@
         "step_count": "5",
         "surface": "concrete",
         "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.5942846,
+            49.2242316
+          ],
+          [
+            16.5942705,
+            49.2242279
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1396212124,
+        "@url": "https://www.openstreetmap.org/way/1396212124",
+        "colonnade:left": "open",
+        "covered": "colonnade",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "5",
+        "surface": "concrete"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.5942792,
+            49.2242138
+          ],
+          [
+            16.5942705,
+            49.2242279
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1396212126,
+        "@url": "https://www.openstreetmap.org/way/1396212126",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "5",
+        "surface": "concrete"
       }
     },
     {
@@ -24066,10 +24139,47 @@
         "@type": "way",
         "@id": 1495887690,
         "@url": "https://www.openstreetmap.org/way/1495887690",
+        "check_date:handrail": "2026-12-20",
+        "check_date:ramp": "2026-12-20",
+        "handrail": "no",
         "highway": "steps",
         "incline": "down",
+        "ramp": "no",
         "step_count": "6",
         "surface": "concrete"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.6530837,
+            49.1362422
+          ],
+          [
+            16.6530757,
+            49.1361721
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1499104545,
+        "@url": "https://www.openstreetmap.org/way/1499104545",
+        "check_date:handrail": "2026-12-22",
+        "check_date:ramp": "2026-12-22",
+        "check_date:tactile_paving": "2026-12-22",
+        "handrail": "no",
+        "highway": "steps",
+        "incline": "up",
+        "lit": "yes",
+        "ramp": "no",
+        "smoothness": "excellent",
+        "step_count": "6",
+        "surface": "paving_stones",
+        "tactile_paving": "no"
       }
     },
     {
@@ -34430,13 +34540,16 @@
         "@type": "way",
         "@id": 1085895377,
         "@url": "https://www.openstreetmap.org/way/1085895377",
+        "check_date:ramp": "2026-12-21",
+        "check_date:tactile_paving": "2026-12-21",
         "handrail": "yes",
         "highway": "steps",
         "incline": "down",
         "lit": "no",
         "ramp": "no",
         "step_count": "9",
-        "surface": "metal"
+        "surface": "metal",
+        "tactile_paving": "no"
       }
     },
     {
@@ -57543,6 +57656,40 @@
         "smoothness": "excellent",
         "step_count": "21",
         "surface": "paving_stones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.6034231,
+            49.2033977
+          ],
+          [
+            16.6035298,
+            49.203452
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 4742789,
+        "@url": "https://www.openstreetmap.org/way/4742789",
+        "check_date": "2026-12-21",
+        "handrail": "yes",
+        "handrail:left": "yes",
+        "handrail:right": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "lit": "no",
+        "ramp": "no",
+        "ramp:wheelchair": "no",
+        "step_count": "22",
+        "surface": "concrete",
+        "tactile_paving": "no",
+        "wheelchair": "no"
       }
     },
     {

@@ -4241,7 +4241,10 @@
         "name": "Pastevní vrch (Hutberk)",
         "name:de": "Hutberg",
         "natural": "peak",
-        "source": "ČÚZK"
+        "source": "ČÚZK",
+        "wikidata": "Q97312993",
+        "wikimedia_commons": "Category:Pastevní vrch",
+        "wikipedia": "cs:Pastevní vrch"
       }
     },
     {
@@ -66512,7 +66515,6 @@
         "@type": "node",
         "@id": 915336414,
         "@url": "https://www.openstreetmap.org/node/915336414",
-        "bicycle": "yes",
         "ele": "367",
         "hiking": "yes",
         "information": "guidepost",
@@ -75213,23 +75215,6 @@
         "@id": 1094288762,
         "@url": "https://www.openstreetmap.org/node/1094288762",
         "ele": "405.1"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.4967805,
-          49.993693
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 1094295186,
-        "@url": "https://www.openstreetmap.org/node/1094295186",
-        "amenity": "parking",
-        "ele": "402.8"
       }
     },
     {
@@ -200349,7 +200334,7 @@
         "information": "guidepost",
         "name": "Hrubá Skála, u hřbitova",
         "operator": "cz:KČT",
-        "ref": "LY024",
+        "ref": "LY024;SM503",
         "tourism": "information"
       }
     },
@@ -237743,7 +237728,7 @@
         "ele": "942",
         "name": "Vysoký les",
         "name:cs": "Vysoký les",
-        "name:de": "Hochwiese",
+        "name:de": "Hochwald",
         "natural": "peak",
         "source": "ČÚZK",
         "wikidata": "Q109657621"
@@ -286181,9 +286166,9 @@
         "bicycle": "yes",
         "ele": "255",
         "information": "guidepost",
-        "name": "Doubravice",
+        "name": "Hrubá Skála - Doubravice",
         "operator": "cz:KČT",
-        "ref": "LY019",
+        "ref": "LY019;SM512",
         "tourism": "information"
       }
     },
@@ -347460,11 +347445,11 @@
         "@url": "https://www.openstreetmap.org/node/4755016126",
         "ele": "595",
         "hiking": "yes",
-        "information": "guidepost",
         "name": "Kozlov",
         "operator": "cz:KČT",
         "ref": "TA193",
-        "tourism": "information"
+        "removed:information": "guidepost",
+        "removed:tourism": "information"
       }
     },
     {
@@ -347472,8 +347457,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.938358,
-          49.460014
+          14.9389012,
+          49.4598
         ]
       },
       "properties": {
@@ -390917,6 +390902,7 @@
         "@id": 5194603828,
         "@url": "https://www.openstreetmap.org/node/5194603828",
         "ele": "330.2",
+        "name": "Na Šutrovně",
         "natural": "peak"
       }
     },
@@ -393463,6 +393449,7 @@
         "@id": 5241407743,
         "@url": "https://www.openstreetmap.org/node/5241407743",
         "ele": "272.6",
+        "name": "Javůrka",
         "natural": "peak"
       }
     },
@@ -411927,8 +411914,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.5502168,
-          50.6993085
+          14.5501967,
+          50.6992728
         ]
       },
       "properties": {
@@ -494384,7 +494371,9 @@
         "@url": "https://www.openstreetmap.org/node/8781386309",
         "ele": "680",
         "name": "Przełęcz Trzy Koguty",
-        "natural": "saddle"
+        "natural": "saddle",
+        "wikidata": "Q11829715",
+        "wikipedia": "pl:Trzy Koguty"
       }
     },
     {
@@ -503391,6 +503380,7 @@
         "@id": 9203147337,
         "@url": "https://www.openstreetmap.org/node/9203147337",
         "ele": "259",
+        "name": "Fomberka",
         "natural": "peak",
         "source": "ČÚZK"
       }
@@ -535982,6 +535972,7 @@
         "@id": 10574247708,
         "@url": "https://www.openstreetmap.org/node/10574247708",
         "ele": "280.8",
+        "name": "Na Březině",
         "natural": "peak"
       }
     },
@@ -536486,15 +536477,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.405324,
-          49.5042398
+          13.404922,
+          49.5054599
         ]
       },
       "properties": {
         "@type": "node",
         "@id": 10632730727,
         "@url": "https://www.openstreetmap.org/node/10632730727",
-        "ele": "569",
+        "ele": "568",
         "name": "Holý vrch",
         "natural": "peak",
         "wikidata": "Q91116873"
@@ -536505,8 +536496,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.4174256,
-          49.4971359
+          13.4174646,
+          49.496752
         ]
       },
       "properties": {
@@ -536523,8 +536514,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.4137425,
-          49.4991683
+          13.4131879,
+          49.4989773
         ]
       },
       "properties": {
@@ -536569,6 +536560,7 @@
         "@id": 10632730731,
         "@url": "https://www.openstreetmap.org/node/10632730731",
         "ele": "571",
+        "name": "Hora",
         "natural": "peak"
       }
     },
@@ -615539,6 +615531,7 @@
         "@id": 12944790481,
         "@url": "https://www.openstreetmap.org/node/12944790481",
         "ele": "326.7",
+        "name": "Velinský vrch",
         "natural": "peak"
       }
     },
@@ -615999,6 +615992,7 @@
         "@id": 12945200958,
         "@url": "https://www.openstreetmap.org/node/12945200958",
         "ele": "330.1",
+        "name": "Vinice",
         "natural": "peak"
       }
     },
@@ -666589,6 +666583,7 @@
         "@id": 13300472976,
         "@url": "https://www.openstreetmap.org/node/13300472976",
         "ele": "245.9",
+        "name": "V Kopci",
         "natural": "peak"
       }
     },
@@ -688578,31 +688573,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1950736,
-          50.5467829
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 13738127892,
-        "@url": "https://www.openstreetmap.org/node/13738127892",
-        "ele": "318",
-        "end_date": "2026-09-30",
-        "hiking": "yes",
-        "information": "guidepost",
-        "name": "Pod Pařátem",
-        "note:end_date": "rozestník pro dočasnou přeložku během rekonstrukce silnice III/27921 v úseku hřbitov - zámek",
-        "operator": "local",
-        "ref": "AT009",
-        "source:end_date": "https://ceskyrajvakci.cz/uzavirka-silnice-hruba-skala-9-4-30-9-2026/",
-        "tourism": "information"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.1994066,
           50.5445637
         ]
@@ -709461,6 +709431,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.3880393,
+          49.4836768
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14253352757,
+        "@url": "https://www.openstreetmap.org/node/14253352757",
+        "ele": "508",
+        "name": "Malinecká skála",
+        "natural": "rock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.3912218,
           49.4820491
         ]
@@ -712345,6 +712333,7 @@
         "@id": 14359590956,
         "@url": "https://www.openstreetmap.org/node/14359590956",
         "ele": "270.5",
+        "name": "Holický vrch",
         "natural": "peak"
       }
     },
@@ -715990,6 +715979,203 @@
         "material": "wood",
         "name": "Vodník",
         "tourism": "artwork"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0284642,
+          50.0850111
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506082790,
+        "@url": "https://www.openstreetmap.org/node/14506082790",
+        "ele": "326.7",
+        "name": "Koudelka",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8608375,
+          49.9814803
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506168315,
+        "@url": "https://www.openstreetmap.org/node/14506168315",
+        "ele": "248.5",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9873237,
+          50.0805064
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506263036,
+        "@url": "https://www.openstreetmap.org/node/14506263036",
+        "ele": "264.5",
+        "name": "Homole",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.786888,
+          50.0283668
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506475788,
+        "@url": "https://www.openstreetmap.org/node/14506475788",
+        "ele": "236",
+        "name": "Na Vinici",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.396663,
+          49.4916698
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708100,
+        "@url": "https://www.openstreetmap.org/node/14506708100",
+        "ele": "562",
+        "name": "Pahorky",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3957059,
+          49.4870804
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708101,
+        "@url": "https://www.openstreetmap.org/node/14506708101",
+        "ele": "529",
+        "name": "Mečínská hůrka",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3835559,
+          49.4759854
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708127,
+        "@url": "https://www.openstreetmap.org/node/14506708127",
+        "ele": "535",
+        "name": "Bor",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3743841,
+          49.4746691
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708128,
+        "@url": "https://www.openstreetmap.org/node/14506708128",
+        "ele": "533",
+        "name": "Planá hora",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4082528,
+          49.4608218
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708189,
+        "@url": "https://www.openstreetmap.org/node/14506708189",
+        "ele": "504",
+        "name": "Osenice",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4103925,
+          49.4677279
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708190,
+        "@url": "https://www.openstreetmap.org/node/14506708190",
+        "ele": "544",
+        "name": "Horův lesík",
+        "natural": "peak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4014112,
+          49.4706294
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14506708191,
+        "@url": "https://www.openstreetmap.org/node/14506708191",
+        "ele": "477",
+        "name": "Hůrka",
+        "natural": "peak"
       }
     },
     {
@@ -1860386,6 +1860572,49 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.4971472,
+            49.9938055
+          ],
+          [
+            16.4972806,
+            49.9935424
+          ],
+          [
+            16.4971798,
+            49.9935213
+          ],
+          [
+            16.4970945,
+            49.9936896
+          ],
+          [
+            16.4965056,
+            49.9935662
+          ],
+          [
+            16.4964575,
+            49.993661
+          ],
+          [
+            16.4971472,
+            49.9938055
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1597056331,
+        "@url": "https://www.openstreetmap.org/way/1597056331",
+        "amenity": "parking",
+        "ele": "402.8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
           [
@@ -1947438,6 +1947667,53 @@
         "wikidata": "Q99172",
         "wikimedia_commons": "Category:Prague Ruzyně Airport",
         "wikipedia": "cs:Letiště Václava Havla Praha"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                16.4964575,
+                49.993661
+              ],
+              [
+                16.4965056,
+                49.9935662
+              ],
+              [
+                16.4970945,
+                49.9936896
+              ],
+              [
+                16.4971798,
+                49.9935213
+              ],
+              [
+                16.4972806,
+                49.9935424
+              ],
+              [
+                16.4971472,
+                49.9938055
+              ],
+              [
+                16.4964575,
+                49.993661
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1597056331,
+        "@url": "https://www.openstreetmap.org/way/1597056331",
+        "amenity": "parking",
+        "ele": "402.8"
       }
     }
   ]

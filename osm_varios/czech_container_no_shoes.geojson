@@ -30029,6 +30029,47 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0104674,
+          48.8047702
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14507191775,
+        "@url": "https://www.openstreetmap.org/node/14507191775",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:small_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3769102,
+          50.1323752
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14512081129,
+        "@url": "https://www.openstreetmap.org/node/14512081129",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
         "type": "LineString",
         "coordinates": [
           [
@@ -34833,6 +34874,46 @@
         "ref:ekokom": "10637",
         "ref:ruian:addr": "86055712",
         "website": "https://www.lelekovice.cz/sluzby/ekodvur/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            17.3372346,
+            49.0903879
+          ],
+          [
+            17.3371689,
+            49.0903651
+          ],
+          [
+            17.33724,
+            49.0902763
+          ],
+          [
+            17.337307,
+            49.0902992
+          ],
+          [
+            17.3372346,
+            49.0903879
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1596220858,
+        "@url": "https://www.openstreetmap.org/way/1596220858",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
       }
     },
     {
@@ -39926,6 +40007,50 @@
         "ref:ekokom": "10637",
         "ref:ruian:addr": "86055712",
         "website": "https://www.lelekovice.cz/sluzby/ekodvur/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                17.3371689,
+                49.0903651
+              ],
+              [
+                17.33724,
+                49.0902763
+              ],
+              [
+                17.337307,
+                49.0902992
+              ],
+              [
+                17.3372346,
+                49.0903879
+              ],
+              [
+                17.3371689,
+                49.0903651
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1596220858,
+        "@url": "https://www.openstreetmap.org/way/1596220858",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
       }
     }
   ]

@@ -16290,8 +16290,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.4734925,
-          50.1141474
+          14.4735183,
+          50.114189
         ]
       },
       "properties": {
@@ -20320,9 +20320,12 @@
         "@type": "node",
         "@id": 1457625063,
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
+        "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
+        "recycling:green_waste": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },
@@ -37129,6 +37132,7 @@
         "@type": "node",
         "@id": 2159313655,
         "amenity": "recycling",
+        "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -137524,6 +137528,7 @@
         "@type": "node",
         "@id": 5555127849,
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -167709,7 +167714,8 @@
         "@type": "node",
         "@id": 6771269367,
         "amenity": "recycling",
-        "check_date:recycling": "2024-10-02",
+        "check_date:recycling": "2026-12-25",
+        "recycling:cans": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -224425,6 +224431,7 @@
         "@type": "node",
         "@id": 7977194442,
         "amenity": "recycling",
+        "check_date": "2026-12-25",
         "recycling:beverage_cartons": "yes",
         "recycling:electrical_appliances": "yes",
         "recycling:glass": "yes",
@@ -352127,10 +352134,9 @@
         "@type": "node",
         "@id": 9472757169,
         "amenity": "recycling",
-        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "no",
-        "recycling:plastic_packaging": "yes",
+        "recycling:plastic": "yes",
         "recycling_type": "container"
       }
     },
@@ -440912,6 +440918,7 @@
         "@type": "node",
         "@id": 9871361525,
         "amenity": "recycling",
+        "opening_hours": "nepřetržitě",
         "recycling:beverage_cartons": "yes",
         "recycling:cans": "yes",
         "recycling:clothes": "yes",
@@ -513713,6 +513720,7 @@
         "@id": 10720877190,
         "amenity": "recycling",
         "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -513799,6 +513807,8 @@
         "amenity": "recycling",
         "operator": "Obec Tuchlovice",
         "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:elektro": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -514449,11 +514459,12 @@
         "@type": "node",
         "@id": 10727906060,
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
         "recycling:batteries": "yes",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass_bottles": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
+        "recycling:paper": "yes",
         "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
@@ -535473,6 +535484,7 @@
         "@type": "node",
         "@id": 11101318343,
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -627664,6 +627676,7 @@
         "amenity": "recycling",
         "operator": "Obec Tuchlovice",
         "recycling:cans": "yes",
+        "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -656507,6 +656520,7 @@
         "amenity": "recycling",
         "operator": "Obec Tuchlovice",
         "recycling:cans": "yes",
+        "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling_type": "container"
@@ -692519,13 +692533,12 @@
         "@type": "node",
         "@id": 12205578544,
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
         "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:green_waste": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
-        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },
@@ -707337,6 +707350,7 @@
         "@id": 12430225775,
         "amenity": "recycling",
         "recycling:cans": "yes",
+        "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling_type": "container"
@@ -751218,6 +751232,26 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9910971,
+          50.0828362
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 12885818692,
+        "amenity": "recycling",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
         "recycling_type": "container"
       }
     },
@@ -808987,6 +809021,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.3942335,
+          49.9708575
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 13712374772,
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.9790275,
           49.7121843
         ]
@@ -858504,6 +858557,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.4239688,
+          49.9451961
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14518731333,
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.3243238,
           49.5931382
         ]
@@ -858520,6 +858593,26 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4747384,
+          49.9956062
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14518788801,
+        "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
         "recycling_type": "container"
       }
     },
@@ -858576,6 +858669,178 @@
         "amenity": "recycling",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5004825,
+          50.1260143
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14519966978,
+        "amenity": "recycling",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4948576,
+          50.1278097
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14519966981,
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0614372,
+          49.2527406
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14520042876,
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3148847,
+          50.7154188
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14520265810,
+        "amenity": "recycling",
+        "recycling:cardboard": "yes",
+        "recycling:clothes": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:newspaper": "no",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6479418,
+          50.8420321
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14520430653,
+        "amenity": "recycling",
+        "check_date": "2026-12-25",
+        "check_date:recycling": "2026-12-25",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9171164,
+          50.5623998
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14521054499,
+        "amenity": "recycling",
+        "check_date": "2026-12-25",
+        "check_date:recycling": "2026-12-25",
+        "recycling:food_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0573805,
+          49.2522883
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14521414041,
+        "amenity": "recycling",
+        "recycling:cooking_oil": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0591269,
+          49.2543482
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14521414051,
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:green_waste": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
     },

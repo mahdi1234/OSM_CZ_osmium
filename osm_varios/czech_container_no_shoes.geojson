@@ -13319,11 +13319,12 @@
         "@id": 10727906060,
         "@url": "https://www.openstreetmap.org/node/10727906060",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-25",
         "recycling:batteries": "yes",
+        "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:glass_bottles": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
+        "recycling:paper": "yes",
         "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
@@ -30086,6 +30087,33 @@
         "recycling:clothes": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3148847,
+          50.7154188
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14520265810,
+        "@url": "https://www.openstreetmap.org/node/14520265810",
+        "amenity": "recycling",
+        "recycling:cardboard": "yes",
+        "recycling:clothes": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:newspaper": "no",
+        "recycling:paper": "yes",
+        "recycling:paper_packaging": "yes",
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",

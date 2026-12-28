@@ -11145,9 +11145,18 @@
         "@type": "way",
         "@id": 32704597,
         "@url": "https://www.openstreetmap.org/way/32704597",
+        "check_date:handrail": "2026-12-27",
+        "check_date:ramp": "2026-12-27",
+        "check_date:surface": "2026-12-27",
+        "check_date:tactile_paving": "2026-12-27",
+        "handrail": "yes",
         "highway": "steps",
+        "incline": "down",
         "name": "Velké stupně",
-        "steps": "yes"
+        "ramp": "no",
+        "steps": "yes",
+        "surface": "sett",
+        "tactile_paving": "no"
       }
     },
     {
@@ -17225,7 +17234,16 @@
         "@type": "way",
         "@id": 39633978,
         "@url": "https://www.openstreetmap.org/way/39633978",
-        "highway": "steps"
+        "check_date:handrail": "2026-12-27",
+        "check_date:ramp": "2026-12-27",
+        "check_date:surface": "2026-12-27",
+        "check_date:tactile_paving": "2026-12-27",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "surface": "paving_stones",
+        "tactile_paving": "no"
       }
     },
     {
@@ -22190,8 +22208,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            13.1820711,
-            50.3921355
+            13.1820696,
+            50.3921543
           ],
           [
             13.1820676,
@@ -184512,36 +184530,17 @@
         "@type": "way",
         "@id": 489644768,
         "@url": "https://www.openstreetmap.org/way/489644768",
+        "check_date:handrail": "2026-12-27",
+        "check_date:ramp": "2026-12-27",
+        "check_date:tactile_paving": "2026-12-27",
+        "handrail": "yes",
         "highway": "steps",
         "incline": "up",
         "lit": "yes",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
         "surface": "concrete",
-        "width": "2"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            14.7351637,
-            50.0654104
-          ],
-          [
-            14.7351162,
-            50.0653969
-          ]
-        ]
-      },
-      "properties": {
-        "@type": "way",
-        "@id": 489644769,
-        "@url": "https://www.openstreetmap.org/way/489644769",
-        "highway": "steps",
-        "incline": "up",
-        "lit": "yes",
-        "surface": "concrete",
+        "tactile_paving": "no",
         "width": "2"
       }
     },
@@ -208640,36 +208639,6 @@
         "@url": "https://www.openstreetmap.org/way/575840324",
         "highway": "steps",
         "incline": "up"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            13.4272624,
-            50.4869942
-          ],
-          [
-            13.4273258,
-            50.4868006
-          ],
-          [
-            13.427334,
-            50.4867813
-          ]
-        ]
-      },
-      "properties": {
-        "@type": "way",
-        "@id": 576062353,
-        "@url": "https://www.openstreetmap.org/way/576062353",
-        "highway": "steps",
-        "incline": "up",
-        "lit": "no",
-        "surface": "concrete",
-        "width": "2"
       }
     },
     {
@@ -255686,9 +255655,13 @@
         "@type": "way",
         "@id": 832903796,
         "@url": "https://www.openstreetmap.org/way/832903796",
+        "check_date:ramp": "2026-12-27",
+        "check_date:surface": "2026-12-27",
         "handrail": "yes",
         "highway": "steps",
-        "incline": "down"
+        "incline": "down",
+        "ramp": "no",
+        "surface": "paving_stones"
       }
     },
     {
@@ -366031,7 +366004,10 @@
         "@type": "way",
         "@id": 1288851418,
         "@url": "https://www.openstreetmap.org/way/1288851418",
-        "highway": "steps"
+        "check_date:handrail": "2026-12-27",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up"
       }
     },
     {
@@ -368355,6 +368331,97 @@
         "@id": 1292912940,
         "@url": "https://www.openstreetmap.org/way/1292912940",
         "highway": "steps"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4326616,
+            50.4879862
+          ],
+          [
+            13.4325598,
+            50.4879789
+          ],
+          [
+            13.4324257,
+            50.4879712
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1292968127,
+        "@url": "https://www.openstreetmap.org/way/1292968127",
+        "check_date:handrail": "2026-12-27",
+        "check_date:ramp": "2026-12-27",
+        "check_date:surface": "2026-12-27",
+        "check_date:tactile_paving": "2026-12-27",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "surface": "sett",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4325853,
+            50.4887719
+          ],
+          [
+            13.4322782,
+            50.4887298
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1292968129,
+        "@url": "https://www.openstreetmap.org/way/1292968129",
+        "check_date:handrail": "2026-12-27",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4322271,
+            50.489331
+          ],
+          [
+            13.4320676,
+            50.4893074
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1292968130,
+        "@url": "https://www.openstreetmap.org/way/1292968130",
+        "check_date:handrail": "2026-12-27",
+        "check_date:ramp": "2026-12-27",
+        "check_date:surface": "2026-12-27",
+        "check_date:tactile_paving": "2026-12-27",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "surface": "sett",
+        "tactile_paving": "no"
       }
     },
     {
@@ -395465,6 +395532,8 @@
         "@type": "way",
         "@id": 1354697814,
         "@url": "https://www.openstreetmap.org/way/1354697814",
+        "check_date:handrail": "2026-12-27",
+        "handrail": "no",
         "highway": "steps",
         "incline": "up"
       }
@@ -402159,6 +402228,8 @@
         "@type": "way",
         "@id": 1366077908,
         "@url": "https://www.openstreetmap.org/way/1366077908",
+        "check_date:handrail": "2026-12-27",
+        "handrail": "no",
         "highway": "steps",
         "surface": "paving_stones"
       }
@@ -425270,7 +425341,9 @@
         "@type": "way",
         "@id": 1419236015,
         "@url": "https://www.openstreetmap.org/way/1419236015",
-        "highway": "steps"
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down"
       }
     },
     {
@@ -476671,7 +476744,9 @@
         "@type": "way",
         "@id": 1541082721,
         "@url": "https://www.openstreetmap.org/way/1541082721",
+        "handrail": "yes",
         "highway": "steps",
+        "incline": "up",
         "lit": "yes",
         "ramp": "no",
         "surface": "metal"
@@ -499897,12 +499972,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            15.1948945,
-            49.767799
+            15.1948421,
+            49.7677848
           ],
           [
-            15.1949436,
-            49.7677283
+            15.1949426,
+            49.767699
           ],
           [
             15.1950293,
@@ -499944,8 +500019,8 @@
             48.9097112
           ],
           [
-            16.641024,
-            48.9097586
+            16.6410269,
+            48.9097605
           ]
         ]
       },
@@ -499953,6 +500028,95 @@
         "@type": "way",
         "@id": 1597773287,
         "@url": "https://www.openstreetmap.org/way/1597773287",
+        "highway": "steps"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.4323425,
+            50.4885435
+          ],
+          [
+            13.4327272,
+            50.4885669
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1597861272,
+        "@url": "https://www.openstreetmap.org/way/1597861272",
+        "check_date:handrail": "2026-12-27",
+        "check_date:ramp": "2026-12-27",
+        "check_date:surface": "2026-12-27",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "no",
+        "surface": "sett"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.1805555,
+            50.3922135
+          ],
+          [
+            13.180581,
+            50.3921712
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1597919899,
+        "@url": "https://www.openstreetmap.org/way/1597919899",
+        "highway": "steps"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.1799808,
+            50.3946865
+          ],
+          [
+            13.1800472,
+            50.3946775
+          ],
+          [
+            13.1800988,
+            50.3946544
+          ],
+          [
+            13.180123,
+            50.3946275
+          ],
+          [
+            13.180133,
+            50.394589
+          ],
+          [
+            13.1801304,
+            50.3945465
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1597919921,
+        "@url": "https://www.openstreetmap.org/way/1597919921",
         "highway": "steps"
       }
     },

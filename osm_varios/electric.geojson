@@ -2428,14 +2428,11 @@
         "@id": 1425040336,
         "@url": "https://www.openstreetmap.org/node/1425040336",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-27",
         "recycling:cans": "yes",
-        "recycling:clothes": "yes",
-        "recycling:cooking_oil": "yes",
-        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
-        "recycling:scrap_metal": "yes",
-        "recycling:shoes": "yes",
         "recycling:small_electrical_appliances": "yes",
         "recycling_type": "container"
       }
@@ -55947,6 +55944,28 @@
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:shoes": "yes",
+        "recycling:small_electrical_appliances": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8137485,
+          49.8908205
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 13389638795,
+        "@url": "https://www.openstreetmap.org/node/13389638795",
+        "amenity": "recycling",
+        "recycling:batteries": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
         "recycling:small_electrical_appliances": "yes",
         "recycling_type": "container"
       }

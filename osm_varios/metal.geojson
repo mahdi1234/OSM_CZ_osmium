@@ -11270,12 +11270,15 @@
         "@id": 2321031856,
         "@url": "https://www.openstreetmap.org/node/2321031856",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-27",
         "location": "overground",
         "recycling:cans": "yes",
+        "recycling:clothes": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling:shoes": "yes",
         "recycling_type": "container"
       }
     },
@@ -37616,13 +37619,14 @@
         "@id": 6646154923,
         "@url": "https://www.openstreetmap.org/node/6646154923",
         "amenity": "recycling",
+        "check_date:recycling": "2026-12-23",
         "recycling:batteries": "yes",
         "recycling:cans": "yes",
         "recycling:clothes": "yes",
         "recycling:cooking_oil": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
-        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
         "recycling:scrap_metal": "yes",
         "recycling:shoes": "yes",
         "recycling:small_electrical_appliances": "yes",
@@ -49120,6 +49124,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.0734766,
+          49.1577608
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 8343327124,
+        "@url": "https://www.openstreetmap.org/node/8343327124",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "yes",
+        "recycling:cans": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "yes",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.8113568,
           49.3485142
         ]
@@ -60071,30 +60101,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.495406,
-          49.2166614
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 9409774648,
-        "@url": "https://www.openstreetmap.org/node/9409774648",
-        "amenity": "recycling",
-        "recycling:beverage_cartons": "yes",
-        "recycling:cans": "yes",
-        "recycling:glass": "no",
-        "recycling:green_waste": "yes",
-        "recycling:paper": "yes",
-        "recycling:plastic": "yes",
-        "recycling:scrap_metal": "yes",
-        "recycling_type": "container"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.5218675,
           49.3187246
         ]
@@ -66799,7 +66805,7 @@
         "@id": 9871361525,
         "@url": "https://www.openstreetmap.org/node/9871361525",
         "amenity": "recycling",
-        "opening_hours": "nepřetržitě",
+        "opening_hours": "24/7",
         "recycling:beverage_cartons": "yes",
         "recycling:cans": "yes",
         "recycling:clothes": "yes",
@@ -74394,32 +74400,6 @@
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
-        "recycling:scrap_metal": "yes",
-        "recycling_type": "container"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.6288323,
-          49.2154679
-        ]
-      },
-      "properties": {
-        "@type": "node",
-        "@id": 10537176409,
-        "@url": "https://www.openstreetmap.org/node/10537176409",
-        "amenity": "recycling",
-        "recycling:beverage_cartons": "yes",
-        "recycling:cans": "yes",
-        "recycling:glass": "yes",
-        "recycling:glass_bottles": "yes",
-        "recycling:paper": "yes",
-        "recycling:plastic": "yes",
-        "recycling:plastic_bottles": "yes",
-        "recycling:plastic_packaging": "yes",
         "recycling:scrap_metal": "yes",
         "recycling_type": "container"
       }
@@ -151004,6 +150984,7 @@
         "@url": "https://www.openstreetmap.org/way/982089330",
         "amenity": "recycling",
         "name": "Sběrné suroviny",
+        "opening_hours": "Mo-Fr 07:30-15:30; Sa 07:30-11:30",
         "recycling:batteries": "yes",
         "recycling:electrical_appliances": "yes",
         "recycling:scrap_metal": "yes",
@@ -180262,6 +180243,7 @@
         "@url": "https://www.openstreetmap.org/way/982089330",
         "amenity": "recycling",
         "name": "Sběrné suroviny",
+        "opening_hours": "Mo-Fr 07:30-15:30; Sa 07:30-11:30",
         "recycling:batteries": "yes",
         "recycling:electrical_appliances": "yes",
         "recycling:scrap_metal": "yes",

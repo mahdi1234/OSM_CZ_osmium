@@ -9943,12 +9943,12 @@
         "type": "LineString",
         "coordinates": [
           [
-            16.4952086,
-            49.2166173
+            16.4951831,
+            49.2166059
           ],
           [
-            16.4952233,
-            49.2166245
+            16.4952025,
+            49.2166135
           ]
         ]
       },
@@ -11395,13 +11395,15 @@
         "@type": "way",
         "@id": 1503459711,
         "@url": "https://www.openstreetmap.org/way/1503459711",
+        "check_date:tactile_paving": "2026-12-28",
         "handrail": "no",
         "highway": "steps",
         "incline": "up",
         "level": "0;0.5",
         "ramp": "no",
         "step_count": "4",
-        "surface": "wood"
+        "surface": "wood",
+        "tactile_paving": "no"
       }
     },
     {
@@ -17667,6 +17669,38 @@
         "level": "-0.5;0",
         "lit": "yes",
         "ramp": "separate",
+        "step_count": "5",
+        "surface": "concrete",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.5691037,
+            49.2169416
+          ],
+          [
+            16.5691126,
+            49.2169273
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1535151324,
+        "@url": "https://www.openstreetmap.org/way/1535151324",
+        "check_date:handrail": "2026-12-19",
+        "check_date:ramp": "2026-12-28",
+        "check_date:surface": "2026-12-28",
+        "check_date:tactile_paving": "2026-12-28",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "no",
         "step_count": "5",
         "surface": "concrete",
         "tactile_paving": "no"
@@ -24267,6 +24301,38 @@
         "step_count": "6",
         "surface": "stone",
         "wheelchair": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.5690468,
+            49.2170362
+          ],
+          [
+            16.5690685,
+            49.2169967
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1535151321,
+        "@url": "https://www.openstreetmap.org/way/1535151321",
+        "check_date:handrail": "2026-12-19",
+        "check_date:ramp": "2026-12-28",
+        "check_date:surface": "2026-12-28",
+        "check_date:tactile_paving": "2026-12-28",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "no",
+        "step_count": "6",
+        "surface": "concrete",
+        "tactile_paving": "no"
       }
     },
     {
@@ -46222,6 +46288,38 @@
         "type": "LineString",
         "coordinates": [
           [
+            16.6120825,
+            49.1981105
+          ],
+          [
+            16.611947,
+            49.1979977
+          ]
+        ]
+      },
+      "properties": {
+        "@type": "way",
+        "@id": 1564639081,
+        "@url": "https://www.openstreetmap.org/way/1564639081",
+        "check_date:handrail": "2026-12-29",
+        "check_date:ramp": "2026-12-29",
+        "check_date:surface": "2026-12-29",
+        "check_date:tactile_paving": "2026-12-29",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "13",
+        "surface": "concrete",
+        "tactile_paving": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             16.5370901,
             49.1906113
           ],
@@ -57716,6 +57814,7 @@
         "@id": 16371565,
         "@url": "https://www.openstreetmap.org/way/16371565",
         "check_date:ramp": "2025-05-29",
+        "check_date:tactile_paving": "2026-12-29",
         "handrail:left": "yes",
         "handrail:right": "yes",
         "highway": "steps",
@@ -57725,7 +57824,8 @@
         "ramp:wheelchair": "no",
         "source": "uhul:ortofoto",
         "step_count": "22",
-        "surface": "metal"
+        "surface": "metal",
+        "tactile_paving": "no"
       }
     },
     {

@@ -19913,6 +19913,7 @@
         "@type": "node",
         "@id": 1440338433,
         "amenity": "recycling",
+        "check_date": "2027-01-01",
         "recycling:electrical_items": "yes",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
@@ -34573,9 +34574,11 @@
         "@type": "node",
         "@id": 2068983022,
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -34677,9 +34680,11 @@
         "@type": "node",
         "@id": 2068983028,
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -34697,9 +34702,11 @@
         "@type": "node",
         "@id": 2068983029,
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -34717,9 +34724,11 @@
         "@type": "node",
         "@id": 2068983030,
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
+        "recycling:scrap_metal": "yes",
         "recycling_type": "container",
         "source": "survey"
       }
@@ -40880,6 +40889,7 @@
         "@type": "node",
         "@id": 2288432344,
         "amenity": "recycling",
+        "opening_hours": "24/7",
         "recycling:beverage_cartons": "yes",
         "recycling:glass": "yes",
         "recycling:glass_bottles": "yes",
@@ -40888,7 +40898,8 @@
         "recycling:plastic": "yes",
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
-        "recycling_type": "container"
+        "recycling_type": "container",
+        "wheelchair": "limited"
       }
     },
     {
@@ -173633,6 +173644,7 @@
         "@type": "node",
         "@id": 6936040971,
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -225262,11 +225274,14 @@
         "@type": "node",
         "@id": 7998814713,
         "amenity": "recycling",
+        "opening_hours": "24/7",
+        "recycling:beverage_cartons": "yes",
         "recycling:cans": "yes",
         "recycling:glass_bottles": "yes",
         "recycling:paper": "yes",
         "recycling:plastic_packaging": "yes",
-        "recycling_type": "container"
+        "recycling_type": "container",
+        "wheelchair": "limited"
       }
     },
     {
@@ -336310,6 +336325,7 @@
         "addr:housenumber": "24",
         "addr:street": "Horymírova",
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -343127,6 +343143,7 @@
         "addr:housenumber": "3",
         "addr:street": "Porubská",
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -343654,6 +343671,7 @@
         "addr:housenumber": "7",
         "addr:street": "Jaselská",
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "fixme": "position",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
@@ -343701,6 +343719,7 @@
         "addr:housenumber": "17",
         "addr:street": "Bohuslava Martinů",
         "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
         "fixme": "position",
         "recycling:plastic": "yes",
         "recycling_type": "container",
@@ -432890,6 +432909,8 @@
         "@type": "node",
         "@id": 9748240217,
         "amenity": "recycling",
+        "check_date": "2027-01-01",
+        "check_date:recycling": "2027-01-01",
         "recycling:batteries": "yes",
         "recycling:cans": "yes",
         "recycling:clothes": "yes",
@@ -432898,8 +432919,7 @@
         "recycling:plastic": "yes",
         "recycling:scrap_metal": "yes",
         "recycling:small_electrical_appliances": "yes",
-        "recycling_type": "container",
-        "survey:date": "2022-05-17"
+        "recycling_type": "container"
       }
     },
     {
@@ -506263,7 +506283,7 @@
         "@type": "node",
         "@id": 10601270736,
         "amenity": "recycling",
-        "recycling:beverage_cartons": "yes",
+        "check_date:recycling": "2026-12-31",
         "recycling:glass": "yes",
         "recycling:paper": "yes",
         "recycling:plastic": "yes",
@@ -797606,6 +797626,7 @@
         "@type": "node",
         "@id": 13519208736,
         "amenity": "recycling",
+        "name": "Sběrný dvůr Sušice",
         "recycling:batteries": "yes",
         "recycling:clothes": "yes",
         "recycling:electrical_appliances": "yes",
@@ -859070,6 +859091,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.9523406,
+          49.2901487
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14520029181,
+        "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.8890179,
           49.2070898
         ]
@@ -859108,6 +859148,28 @@
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
         "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.882076,
+          49.3940622
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14520043526,
+        "amenity": "recycling",
+        "check_date:recycling": "2027-01-01",
+        "recycling:cans": "yes",
+        "recycling:clothes": "yes",
+        "recycling:glass": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic_packaging": "yes",
         "recycling_type": "container"
       }
     },
@@ -859498,6 +859560,42 @@
         "recycling:plastic_bottles": "yes",
         "recycling:plastic_packaging": "yes",
         "recycling:small_appliances": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3752001,
+          49.7667408
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14538999906,
+        "amenity": "recycling",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3752632,
+          49.766059
+        ]
+      },
+      "properties": {
+        "@type": "node",
+        "@id": 14538999912,
+        "amenity": "recycling",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
         "recycling_type": "container"
       }
     },
@@ -880577,16 +880675,24 @@
           [
             [
               [
-                13.3773375,
-                49.8936269
+                13.3773232,
+                49.893375
               ],
               [
-                13.3774518,
-                49.8933224
+                13.3774233,
+                49.8932599
               ],
               [
-                13.3779888,
-                49.8934061
+                13.3774492,
+                49.8932643
+              ],
+              [
+                13.3779202,
+                49.8933449
+              ],
+              [
+                13.3780393,
+                49.893368
               ],
               [
                 13.3780209,
@@ -880597,12 +880703,40 @@
                 49.8935422
               ],
               [
-                13.3779315,
-                49.8937194
+                13.3779594,
+                49.8935558
               ],
               [
-                13.3773375,
-                49.8936269
+                13.3779847,
+                49.8935997
+              ],
+              [
+                13.3779816,
+                49.8936012
+              ],
+              [
+                13.3779704,
+                49.8936067
+              ],
+              [
+                13.3779273,
+                49.8936279
+              ],
+              [
+                13.3778856,
+                49.8936484
+              ],
+              [
+                13.377863,
+                49.8937092
+              ],
+              [
+                13.3773317,
+                49.8936381
+              ],
+              [
+                13.3773232,
+                49.893375
               ]
             ]
           ]
